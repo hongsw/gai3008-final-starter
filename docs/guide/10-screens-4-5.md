@@ -1,0 +1,84 @@
+# 단계 10. 화면 4 · 5 확장
+
+> [← 단계 9](./09-test-build-tag.md) | [가이드 목차](./README.md) | 다음 단계 없음 →
+>
+> 이 단계 프롬프트: [../prompts/step10.md](../prompts/step10.md)
+>
+> 더 공부하기: [UX 휴리스틱](../learn/ux-heuristics.md) · [앱 출시](../learn/app-release.md)
+
+**목표**: 화면 5개가 이어지게 한다 (3개 이상 실제 동작은 이미 충족).
+
+```mermaid
+classDiagram
+    class Place {
+        +String id
+        +String title
+        +String category
+        +String memo
+        +int rating
+        +fromJson(json) Place
+        +toJson() Map
+    }
+    class PlaceRepository {
+        <<abstract>>
+        +fetchAll() Future
+        +create(draft) Future
+        +update(place) Future
+    }
+    class HttpPlaceRepository
+    class MemoryPlaceRepository
+    class FakePlaceRepository
+    class PlaceViewModel {
+        +placesFuture
+        +favoriteCount int
+        +load()
+        +toggleFavorite(id)
+        +save(place, isNew)
+    }
+    class StatsScreen {
+        <<새 화면 4 예시>>
+        +build(context)
+    }
+    PlaceRepository <|.. HttpPlaceRepository
+    PlaceRepository <|.. MemoryPlaceRepository
+    PlaceRepository <|.. FakePlaceRepository
+    PlaceViewModel --> PlaceRepository : 사용
+    PlaceViewModel --> Place : 들고 있음
+    StatsScreen ..> PlaceViewModel : context.watch
+```
+
+새 화면 4·5는 새 Repository나 새 패키지 없이 **이미 있는 `PlaceViewModel`을 `watch`해서** 만들 수 있습니다. `StatsScreen`은 예시 이름이며, 모델에 필드를 더하면 `Place`·`fromJson`·`toJson`과 세 Repository의 샘플 데이터를 함께 고칩니다.
+
+```dart
+// lib/main.dart — 이름 붙은 라우트 자리
+routes: {
+  AppRoutes.home: (_) => const PlaceListScreen(),
+  AppRoutes.screen4: (_) => const TodoScreen(number: 4, hint: '예: 결과 · 통계 · 지도 화면'),
+  AppRoutes.screen5: (_) => const TodoScreen(number: 5, hint: '예: 설정 · 내 정보 · 온보딩 화면'),
+},
+```
+
+**바꾸는 순서**
+1. `lib/screens/todo_screen.dart`를 복사해 `stats_screen.dart` 같은 새 파일을 만든다
+2. 데이터가 필요하면 `context.watch<PlaceViewModel>()`로 **이미 있는 상태**를 읽는다 (예: 카테고리별 개수, 별점 평균)
+3. `main.dart`의 `routes`에서 `TodoScreen`을 새 화면으로 바꿔 끼운다
+4. `lib/widgets/app_drawer.dart`의 메뉴 이름을 바꾼다
+5. 새 화면에도 테스트 하나 (`find.text`로 제목이 보이는지)
+
+**스스로 확인**
+- [ ] ☰에서 5개 화면 모두 이동 가능
+- [ ] 제출 README 4장([제출용 README 틀](submission-checklist.md)) "화면 5개 흐름" 표를 내 화면으로 고침
+
+**흔한 실수**: 새 패키지(지도, 차트)부터 넣기. 기본 위젯으로 먼저 돌게 하고 커밋한 뒤 확장하세요.
+
+이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step10.md](../prompts/step10.md)
+
+마지막 단계입니다. 제출 전에 [12/23 제출 체크리스트](submission-checklist.md)를 확인하세요.
+
+---
+
+[← 단계 9](./09-test-build-tag.md) | [가이드 목차](./README.md) | 다음 단계 없음 →
+
+---
+
+ⓒ 2026 Baryon Labs · 연세대학교 GAI3008-01 교육자료

@@ -1,0 +1,66 @@
+# 단계 1. 실행과 3층 구조
+
+> ← 이전 단계 없음 | [가이드 목차](./README.md) | [단계 2 →](./02-model-repository.md)
+>
+> 이 단계 프롬프트: [../prompts/step01.md](../prompts/step01.md)
+>
+> 더 공부하기: [Flutter 기초](../learn/flutter-basics.md)
+
+**목표**: 앱이 돌고, "이 값은 어디서 오나?"를 화살표로 답할 수 있다.
+
+```mermaid
+flowchart LR
+    subgraph UI["화면 · lib/screens"]
+        L["목록<br/>PlaceListScreen"]
+        D["상세<br/>PlaceDetailScreen"]
+        F["폼<br/>PlaceFormScreen"]
+    end
+    subgraph VMS["ViewModel · lib/viewmodels"]
+        PVM["PlaceViewModel<br/>(ChangeNotifier)"]
+    end
+    subgraph DATA["Repository · lib/data"]
+        HR["HttpPlaceRepository"]
+        MR["MemoryPlaceRepository<br/>(데모 모드)"]
+    end
+    S[("json-server<br/>server/db.json")]
+    UI -->|"읽기 · 버튼"| PVM
+    PVM -->|"요청"| HR
+    PVM -.->|"DEMO=true일 때"| MR
+    HR -->|"HTTP"| S
+    PVM -.->|"notifyListeners"| UI
+```
+
+화면은 서버를 모르고 ViewModel에게만 부탁합니다. 서버와 이야기하는 곳은 Repository 하나뿐이어서, 데모 모드와 테스트는 Repository만 바꿔 끼웁니다. 점선은 "바뀌었다"는 알림이 화면으로 돌아오는 길입니다.
+
+```dart
+// lib/main.dart
+void main() {
+  final PlaceRepository repository = demoMode
+      ? MemoryPlaceRepository()
+      : HttpPlaceRepository();
+  runApp(AppRoot(repository: repository));
+}
+```
+
+- **화면**은 서버를 모르고 ViewModel에게 부탁만 합니다.
+- **ViewModel**은 상태를 들고 있다가 바뀌면 `notifyListeners()`로 알립니다.
+- **Repository**만 서버와 이야기합니다. 그래서 테스트는 가짜(`test/fakes.dart`), 데모 사이트는 메모리 목록으로 바꿔 끼웁니다.
+
+**내 앱으로 바꿀 곳**: `MaterialApp`의 `title`, `theme`의 색, 화면 4·5의 `routes`.
+
+**스스로 확인**
+- [ ] `flutter run -d chrome`으로 목록이 보인다 (서버를 켠 상태)
+- [ ] 서버를 끄고 새로고침하면 오류 화면이 나온다
+- [ ] 화면에 보이는 값 하나를 골라 "화면 → ViewModel → Repository → db.json"으로 말할 수 있다
+
+**흔한 실수**: 화면 파일에서 `http.get`을 직접 부르기. 처음엔 편하지만 테스트가 서버 없이 안 돌고, 3층 설명도 무너집니다.
+
+이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step01.md](../prompts/step01.md)
+
+---
+
+← 이전 단계 없음 | [가이드 목차](./README.md) | [단계 2 →](./02-model-repository.md)
+
+---
+
+ⓒ 2026 Baryon Labs · 연세대학교 GAI3008-01 교육자료
