@@ -25,6 +25,7 @@ class _PlaceFormScreenState extends State<PlaceFormScreen> {
   late String? _category = widget.initial?.category;
   late int _rating = widget.initial?.rating ?? 3;
   bool _saving = false;
+  bool _triedSubmit = false; // 한 번 저장을 눌러 본 뒤부터는 입력할 때마다 다시 검사
 
   bool get _isNew => widget.initial == null;
 
@@ -49,6 +50,7 @@ class _PlaceFormScreenState extends State<PlaceFormScreen> {
 
   Future<void> _submit() async {
     // 검증 실패면 각 칸 아래에 빨간 안내가 뜨고 여기서 멈춘다
+    setState(() => _triedSubmit = true);
     if (!_formKey.currentState!.validate()) return;
 
     final draft = Place(
@@ -86,6 +88,9 @@ class _PlaceFormScreenState extends State<PlaceFormScreen> {
       appBar: AppBar(title: Text(_isNew ? '장소 추가' : '장소 수정')),
       body: Form(
         key: _formKey,
+        autovalidateMode: _triedSubmit
+            ? AutovalidateMode.onUserInteraction
+            : AutovalidateMode.disabled,
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [
