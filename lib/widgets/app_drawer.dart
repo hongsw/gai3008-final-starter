@@ -48,16 +48,18 @@ class AppDrawer extends StatelessWidget {
           ListTile(
             leading: const Icon(Icons.construction),
             title: const Text('4 TODO 화면'),
-            onTap: () => nav
-              ..pop()
-              ..pushNamed(AppRoutes.screen4),
+            onTap: () {
+              nav.pop(); // 서랍을 닫고
+              nav.pushNamed(AppRoutes.screen4); // 이름 붙은 라우트로 이동
+            },
           ),
           ListTile(
             leading: const Icon(Icons.construction),
             title: const Text('5 TODO 화면'),
-            onTap: () => nav
-              ..pop()
-              ..pushNamed(AppRoutes.screen5),
+            onTap: () {
+              nav.pop(); // 서랍을 닫고
+              nav.pushNamed(AppRoutes.screen5); // 이름 붙은 라우트로 이동
+            },
           ),
           const Divider(),
           const Padding(

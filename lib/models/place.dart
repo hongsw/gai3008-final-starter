@@ -17,25 +17,25 @@ class Place {
   final String memo;
   final int rating; // 0~5
 
-  /// 형식이 틀린 항목은 null (앱을 멈추지 않는다, Dart 3 패턴 매칭)
+  /// 서버 JSON(Map) → Place. 형식이 틀린 항목은 null을 돌려준다 (앱을 멈추지 않게).
   static Place? fromJson(Object? json) {
-    return switch (json) {
-      {'id': Object id, 'title': String title, 'category': String category} =>
-        Place(
-          id: '$id',
-          title: title,
-          category: category,
-          memo: switch (json['memo']) {
-            String m => m,
-            _ => '',
-          },
-          rating: switch (json['rating']) {
-            num r => r.toInt(),
-            _ => 0,
-          },
-        ),
-      _ => null,
-    };
+    // 1) Map이 아니거나 꼭 필요한 칸(id · title · category)이 없으면 버린다
+    if (json is! Map) return null;
+    final id = json['id'];
+    final title = json['title'];
+    final category = json['category'];
+    if (id == null || title is! String || category is! String) return null;
+
+    // 2) 있어도 되고 없어도 되는 칸은 기본값을 쓴다
+    final memo = json['memo'];
+    final rating = json['rating'];
+    return Place(
+      id: '$id', // 숫자 id(0.17) · 문자 id(1.x) 모두 문자열로
+      title: title,
+      category: category,
+      memo: memo is String ? memo : '',
+      rating: rating is num ? rating.toInt() : 0,
+    );
   }
 
   /// 서버로 보낼 JSON (id는 json-server가 정하므로 넣지 않는다)

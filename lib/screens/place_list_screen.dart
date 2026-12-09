@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../config.dart';
 import '../models/place.dart';
 import '../viewmodels/place_view_model.dart';
 import '../widgets/app_drawer.dart';
@@ -21,7 +22,8 @@ class PlaceListScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('가 볼 곳'),
+        // 데모 사이트(서버 없음)에서는 제목에 표시해 json-server 버전과 헷갈리지 않게 한다
+        title: Text(demoMode ? '가 볼 곳 · 서버 없는 데모' : '가 볼 곳'),
         actions: [
           // 즐겨찾기 수 — 상세 화면에서 바꿔도 여기 숫자가 같이 바뀐다 (Provider 공유)
           Padding(

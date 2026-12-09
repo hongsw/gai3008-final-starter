@@ -21,6 +21,12 @@ String get apiBase {
   return 'http://localhost:3000';
 }
 
+/// 서버 없이 도는 데모 모드. GitHub Pages 데모 사이트가 이 값을 켜고 빌드한다.
+/// 예) flutter build web --dart-define=DEMO=true
+/// 켜면 json-server 대신 메모리 목록(MemoryPlaceRepository)을 쓴다. 새로고침하면 처음으로 돌아간다.
+/// 수업 기본 실행(json-server)에서는 켜지 않는다.
+const demoMode = bool.fromEnvironment('DEMO');
+
 /// 발표·데모용 시작 상태: normal · slow · error · empty
 /// 예) flutter run -d chrome --dart-define=DEMO_STATE=error
 /// 앱 안의 메뉴(☰ → 데모 상태)에서도 바꿀 수 있다.

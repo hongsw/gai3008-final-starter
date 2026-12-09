@@ -53,18 +53,10 @@ class _DarkPatternDemoState extends State<DarkPatternDemo> {
           style: Theme.of(context).textTheme.titleSmall,
         ),
         const SizedBox(height: 8),
-        LayoutBuilder(
-          builder: (context, c) => c.maxWidth >= 560
-              ? Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Expanded(child: dark),
-                    const SizedBox(width: 12),
-                    Expanded(child: honest),
-                  ],
-                )
-              : Column(children: [dark, const SizedBox(height: 12), honest]),
-        ),
+        // 나쁜 예 → 정직한 예 순서로 위아래에 놓고 비교한다
+        dark,
+        const SizedBox(height: 12),
+        honest,
       ],
     );
   }

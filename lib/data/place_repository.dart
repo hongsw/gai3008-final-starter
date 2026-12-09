@@ -16,16 +16,11 @@ abstract class PlaceRepository {
 
 /// json-server(GET · POST · PATCH)를 쓰는 실제 구현
 class HttpPlaceRepository implements PlaceRepository {
-  HttpPlaceRepository({http.Client? client, String? baseUrl})
-    : _client = client ?? http.Client(),
-      _base = baseUrl ?? apiBase;
-
-  final http.Client _client;
-  final String _base;
+  final _client = http.Client();
   static const _timeout = Duration(seconds: 5);
   static const _json = {'Content-Type': 'application/json; charset=utf-8'};
 
-  Uri _uri(String path) => Uri.parse('$_base/$path');
+  Uri _uri(String path) => Uri.parse('$apiBase/$path');
 
   /// GET /places — await로 응답을 기다린 뒤 JSON → Place 목록
   @override
@@ -35,7 +30,13 @@ class HttpPlaceRepository implements PlaceRepository {
     // 한글이 깨지지 않도록 bytes를 UTF-8로 직접 디코딩
     final decoded = jsonDecode(utf8.decode(res.bodyBytes));
     if (decoded is! List) throw const FormatException('배열이 아닙니다');
-    return decoded.map(Place.fromJson).whereType<Place>().toList();
+    // 형식이 틀린 항목(null)은 빼고 목록을 만든다
+    final places = <Place>[];
+    for (final item in decoded) {
+      final place = Place.fromJson(item);
+      if (place != null) places.add(place);
+    }
+    return places;
   }
 
   /// POST /places — 새 항목 쓰기 (json-server가 id를 붙여 돌려준다)

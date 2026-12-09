@@ -8,6 +8,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import 'config.dart';
+import 'data/memory_place_repository.dart';
 import 'data/place_repository.dart';
 import 'screens/place_list_screen.dart';
 import 'screens/todo_screen.dart';
@@ -15,7 +17,12 @@ import 'viewmodels/place_view_model.dart';
 import 'viewmodels/settings_view_model.dart';
 
 void main() {
-  runApp(AppRoot(repository: HttpPlaceRepository()));
+  // 기본은 json-server. 데모 사이트(--dart-define=DEMO=true)만 메모리 목록을 쓴다.
+  // 화면 코드는 어느 쪽인지 모른다 — Repository를 바꿔 끼우기만 하면 된다.
+  final PlaceRepository repository = demoMode
+      ? MemoryPlaceRepository()
+      : HttpPlaceRepository();
+  runApp(AppRoot(repository: repository));
 }
 
 /// Provider를 앱 위에 올린다. 테스트에서는 repository에 가짜를 넣는다.
