@@ -57,6 +57,8 @@ void main() {
 
 ## 강의자료 다시 보기 (연관 주제)
 
+- [1주 강의자료 p.18](../learn/lectures/W01-course-intro.pdf#page=18) — Flutter로 코드 하나를 iOS · Android · 웹에 함께 내는 이유
+- [1주 강의자료 p.47](../learn/lectures/W01-course-intro.pdf#page=47) — 실습 환경 점검(설치 · 실행 확인 순서)
 - [5주 위젯 치트시트 p.2](../learn/lectures/W05-widget-cheatsheet.pdf#page=2) — 화면을 위젯 트리로 읽는 법(앱 뼈대 → 레이아웃 → 내용)
 - [5주 강의자료 p.21](../learn/lectures/W05-multiplatform-ux-mvvm.pdf#page=21) — 데이터를 다루는 코드와 화면을 그리는 코드를 나누는 이유(관심사 분리 · MVVM)
 - [7주 강의자료 p.47](../learn/lectures/W07-midterm-json-server.pdf#page=47) — 예시 프로젝트의 폴더 구조와 터미널 두 개로 실행하는 순서

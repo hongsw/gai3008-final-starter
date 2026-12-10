@@ -13,7 +13,7 @@ GAI3008-01 응용모바일프로그래밍(2026-2학기) 수업에서 LMS로 나�
 
 | 주차 | 날짜(목) | 주제 | PDF | 쪽수 | 크기 | 관련 가이드 단계 |
 |---|---|---|---|---|---|---|
-| 1 | 9/3 | 수업 소개 · Hello Flutter World | 자료 없음 (공개 준비 중) | – | – | – |
+| 1 | 9/3 | 수업 소개 · Hello Flutter World | [W01-course-intro.pdf](W01-course-intro.pdf) | 49 | 2.6MB | [단계 1](../../guide/01-run-structure.md) |
 | 2 | 9/10 | Dart 기초 문법 · DartPad · FizzBuzz | [W02-hello-flutter-dart.pdf](W02-hello-flutter-dart.pdf) | 63 | 1.9MB | [단계 1](../../guide/01-run-structure.md) |
 | 3 | 9/17 | 플러터와 인사하기 · 위젯 · 모바일 vs 웹 | [W03-hello-flutter.pdf](W03-hello-flutter.pdf) | 49 | 1.7MB | [단계 1](../../guide/01-run-structure.md) |
 | 4 | 9/24 | 첫 화면 구성 · Row/Column · 이벤트 스토밍 (9/17 배포, 9/24 추석 휴강) | [W04-first-screen-ui.pdf](W04-first-screen-ui.pdf) | 34 | 1.2MB | [단계 1](../../guide/01-run-structure.md) |
@@ -38,6 +38,7 @@ GAI3008-01 응용모바일프로그래밍(2026-2학기) 수업에서 LMS로 나�
 
 | 주제 | 어디를 보나 |
 |---|---|
+| 앱 개발 생명주기(SDLC) · MVP 개발 과정 | [W01 p.35](W01-course-intro.pdf#page=35), [p.36](W01-course-intro.pdf#page=36) |
 | 위젯 트리 읽는 법 | [W05 치트시트 p.2](W05-widget-cheatsheet.pdf#page=2) |
 | Row · Column으로 첫 화면 | [W04 p.17](W04-first-screen-ui.pdf#page=17), [p.22](W04-first-screen-ui.pdf#page=22) |
 | 데이터 코드와 화면 코드 나누기(관심사 분리 · MVVM) | [W05 p.21](W05-multiplatform-ux-mvvm.pdf#page=21), [W06 p.13](W06-design-guide-ai-code.pdf#page=13) |
@@ -64,6 +65,8 @@ GAI3008-01 응용모바일프로그래밍(2026-2학기) 수업에서 LMS로 나�
 ## 출처와 이용
 
 강의자료 안의 외부 이미지·인용은 원 출처 표기를 원문 그대로 두었습니다. 출처의 저작권은 각 원저작자에게 있습니다.
+
+공개하면서 개인 연락처와 개인 작업 공간 링크가 있던 세 쪽(W01 p.3, W02 p.63, W04 p.32)은 해당 부분을 검게 가린 이미지 쪽으로 바꿨습니다. 그 쪽은 글자를 선택하거나 검색할 수 없습니다.
 
 이 자료를 다시 쓸 때 학생 개인정보(이름 · 학번 · 연락처 · 학생 작품 화면)를 덧붙이지 마세요.
 

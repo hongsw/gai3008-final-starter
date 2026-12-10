@@ -64,7 +64,7 @@ gai3008-final-starter/
 │   ├── guide/                ← 단계 1~10 진행 가이드, 막힐 때, 제출 체크리스트
 │   ├── prompts/              ← 단계별 기획 · 구현 · 검증 · 리뷰 프롬프트 40개
 │   ├── learn/                ← 주제별 학습 자료 (공식 문서 · 논문 · 영상)
-│   │   └── lectures/         ← 주차별 강의자료 PDF (2~14주 + 기말 가이드 v2.3)
+│   │   └── lectures/         ← 주차별 강의자료 PDF (1~7주 · 11~14주 + 기말 가이드 v2.3)
 │   ├── goal.md · menu.md · progress.md   ← 내가 채우는 양식 3종
 │   ├── CHANGELOG.md          ← 템플릿이 바뀐 기록
 │   └── screenshots/          ← 템플릿 실행 화면 11장
