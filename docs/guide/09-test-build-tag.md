@@ -20,7 +20,7 @@ gitGraph
     commit id: "fakes.dart 고침" type: HIGHLIGHT tag: "v2.0"
 ```
 
-커밋은 단계마다 작게 쌓고, 태그는 "확인 3종이 통과한 커밋"에만 붙입니다. 테스트가 깨진 커밋(뒤집힌 점)을 고친 다음 커밋이 마지막으로 빌드가 성공한 지점이므로 거기에 `v2.0`을 답니다.
+커밋은 단계마다 작게 쌓고, 태그는 확인 3종이 통과한 커밋에만 붙입니다. 그림에서는 테스트가 깨진 커밋(뒤집힌 점) 다음에 그 테스트를 고친 커밋이 마지막으로 빌드가 성공한 지점이므로, 거기에 `v2.0`을 답니다.
 
 ```dart
 // test/fakes.dart — 가짜 Repository를 넣으면 서버 없이 테스트가 돈다
@@ -44,9 +44,9 @@ git tag v2.0 && git push --tags      # 12/23 최종 — 마지막으로 빌드�
 **스스로 확인**
 - [ ] `flutter analyze`: No issues found
 - [ ] `flutter test`: All tests passed
-- [ ] GitHub 저장소의 Tags에 `v0.3`, `v2.0`
+- [ ] GitHub 저장소의 Tags에 `v0.3`, `v2.0`이 보인다
 
-**흔한 실수**: 모델을 바꾸고 `test/fakes.dart`를 안 고쳐 테스트 실패. `--tags` 푸시를 빼먹어 GitHub에 태그가 안 보임.
+**흔한 실수**: 모델을 바꾸고 `test/fakes.dart`를 고치지 않아 테스트가 실패합니다. `--tags` 푸시를 빼먹으면 GitHub에 태그가 보이지 않습니다.
 
 ## 강의자료 다시 보기 (연관 주제)
 

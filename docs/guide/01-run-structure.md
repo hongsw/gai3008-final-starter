@@ -30,7 +30,7 @@ flowchart LR
     PVM -.->|"notifyListeners"| UI
 ```
 
-화면은 서버를 모르고 ViewModel에게만 부탁합니다. 서버와 이야기하는 곳은 Repository 하나뿐이어서, 데모 모드와 테스트는 Repository만 바꿔 끼웁니다. 점선은 "바뀌었다"는 알림이 화면으로 돌아오는 길입니다.
+실선을 따라가면 요청이 화면 → ViewModel → Repository → json-server 순서로 갑니다. 점선은 데모 모드일 때 쓰는 길과, "바뀌었다"는 알림이 화면으로 돌아오는 길입니다.
 
 ```dart
 // lib/main.dart
@@ -42,18 +42,18 @@ void main() {
 }
 ```
 
-- **화면**은 서버를 모르고 ViewModel에게 부탁만 합니다.
-- **ViewModel**은 상태를 들고 있다가 바뀌면 `notifyListeners()`로 알립니다.
-- **Repository**만 서버와 이야기합니다. 그래서 테스트는 가짜(`test/fakes.dart`), 데모 사이트는 메모리 목록으로 바꿔 끼웁니다.
+- 화면은 서버를 모르고 ViewModel에게 부탁만 합니다.
+- ViewModel은 상태를 들고 있다가 값이 바뀌면 `notifyListeners()`로 알립니다.
+- 서버와 이야기하는 곳은 Repository 하나뿐입니다. 그래서 테스트에서는 가짜(`test/fakes.dart`)로, 데모 사이트에서는 메모리 목록으로 Repository만 바꿔 끼웁니다.
 
-**내 앱으로 바꿀 곳**: `MaterialApp`의 `title`, `theme`의 색, 화면 4·5의 `routes`.
+**내 앱으로 바꿀 곳**: `MaterialApp`의 `title`, `theme`의 색, 화면 4 · 5의 `routes`.
 
 **스스로 확인**
-- [ ] `flutter run -d chrome`으로 목록이 보인다 (서버를 켠 상태)
+- [ ] 서버를 켠 상태에서 `flutter run -d chrome`을 실행하면 목록이 보인다
 - [ ] 서버를 끄고 새로고침하면 오류 화면이 나온다
 - [ ] 화면에 보이는 값 하나를 골라 "화면 → ViewModel → Repository → db.json"으로 말할 수 있다
 
-**흔한 실수**: 화면 파일에서 `http.get`을 직접 부르기. 처음엔 편하지만 테스트가 서버 없이 안 돌고, 3층 설명도 무너집니다.
+**흔한 실수**: 화면 파일에서 `http.get`을 직접 부르는 것입니다. 처음엔 편하지만, 그러면 서버 없이는 테스트가 돌지 않고 3층 구조로 설명할 수도 없습니다.
 
 ## 강의자료 다시 보기 (연관 주제)
 

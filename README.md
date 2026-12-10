@@ -1,8 +1,8 @@
 <div align="center">
 
-# 가 볼 곳
+# GAI3008 기말 프로젝트 Flutter 시작 템플릿
 
-**GAI3008 기말 프로젝트 시작 템플릿** — 목록 · 상세 · 폼 3화면이 json-server와 실제로 데이터를 주고받는 Flutter 예시 앱
+**Use this template**으로 복사한 뒤, 예시 앱 "가 볼 곳"을 내 앱으로 바꿔 가며 GAI3008 기말 필수 요소를 채웁니다. 목록 · 상세 · 폼 3화면이 json-server에서 데이터를 읽고 씁니다.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -16,9 +16,9 @@
 
 </div>
 
-**Use this template**으로 내 저장소를 만든 뒤, 예시 앱 "가 볼 곳"(가 보고 싶은 장소 목록)을 **내 중간고사 앱으로 바꿔 가며** 기말 필수 요소를 하나씩 채웁니다. 이 README는 저장소 소개와 문서 지도이고, 단계별 진행은 [docs/guide/](docs/guide/README.md)에 있습니다.
+"가 볼 곳"은 가 보고 싶은 장소를 모아 두는 예시 앱입니다. 템플릿으로 만든 내 저장소에서 이 앱을 내 중간고사 앱으로 바꿔 가며 기말 필수 요소를 하나씩 채웁니다. 이 README에는 저장소 구성과 문서 위치를 모았고, 단계별 진행 방법은 [docs/guide/](docs/guide/README.md)에 있습니다.
 
-**목차** · [기능](#기능) · [화면 갤러리](#화면-갤러리) · [5분 시작](#5분-시작) · [문서 지도](#문서-지도) · [기술 스택](#기술-스택과-기본기-원칙) · [기말 가이드 v2.3](#기말-가이드-v23과의-관계) · [개인정보](#개인정보-주의)
+목차: [기능](#기능) · [화면 갤러리](#화면-갤러리) · [5분 시작](#5분-시작) · [문서 지도](#문서-지도) · [기술 스택](#기술-스택과-기본기-원칙) · [기말 가이드 v2.3](#기말-가이드-v23과의-관계) · [개인정보](#개인정보-주의)
 
 ---
 
@@ -31,11 +31,11 @@
 | 추가 · 수정 폼 | `Form` 검증, POST · PATCH, 다크패턴 예시와 정직한 버전 비교 |
 | 화면 4 · 5 | 내 앱 화면으로 바꿔 끼울 빈 자리(`todo_screen.dart`) |
 
-[데모 사이트](https://hongsw.github.io/gai3008-final-starter/)는 서버 없이 메모리 목록(`DEMO=true`)으로 돌아서, 새로고침하면 처음 데이터로 돌아갑니다. ☰ 메뉴에서 4상태 · 다크패턴 예시 · 움직임 줄이기를 직접 켜 볼 수 있습니다.
+[데모 사이트](https://hongsw.github.io/gai3008-final-starter/)는 서버 없이 메모리에 든 목록(`DEMO=true`)으로 동작하므로, 새로고침하면 처음 데이터로 돌아갑니다. ☰ 메뉴에서 4상태, 다크패턴 예시, 움직임 줄이기를 직접 켜 볼 수 있습니다.
 
 ## 화면 갤러리
 
-**FutureBuilder 4상태** — 사용자가 지금 무슨 일이 일어나는지 늘 알 수 있게
+FutureBuilder 4상태 화면입니다. 앱이 지금 무엇을 하고 있는지 사용자가 늘 알 수 있습니다.
 
 <table>
   <tr>
@@ -47,19 +47,19 @@
 </table>
 
 <details>
-<summary><b>쓰기 · 상태 공유 · 다크패턴 화면 더 보기</b> (6장)</summary>
+<summary><b>쓰기, 상태 공유, 다크패턴 화면 6장 더 보기</b></summary>
 <br>
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="docs/screenshots/03_form_validation.png" alt="폼 검증" width="220"><br><sub>폼 검증 — 빈 칸은 저장 안 됨</sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/03_form_validation.png" alt="폼 검증" width="220"><br><sub>폼 검증: 빈 칸이면 저장 안 됨</sub></td>
     <td align="center" width="33%"><img src="docs/screenshots/05_list_after_post.png" alt="POST 후 목록" width="220"><br><sub>POST 후 목록에 추가</sub></td>
     <td align="center" width="33%"><img src="docs/screenshots/05b_detail_after_patch.png" alt="PATCH 후 상세" width="220"><br><sub>PATCH 후 상세 반영</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/02_detail_favorite_ai.png" alt="상세 즐겨찾기와 AI 카드" width="220"><br><sub>상세 — 즐겨찾기 · AI 예시 카드</sub></td>
-    <td align="center"><img src="docs/screenshots/02b_list_shared_favorite.png" alt="목록에 공유된 즐겨찾기" width="220"><br><sub>Provider 공유 — 목록 하트 · 개수</sub></td>
-    <td align="center"><img src="docs/screenshots/04_form_darkpattern.png" alt="다크패턴 비교" width="220"><br><sub>다크패턴 예시 vs 정직한 버전</sub></td>
+    <td align="center"><img src="docs/screenshots/02_detail_favorite_ai.png" alt="상세 즐겨찾기와 AI 카드" width="220"><br><sub>상세: 즐겨찾기와 AI 예시 카드</sub></td>
+    <td align="center"><img src="docs/screenshots/02b_list_shared_favorite.png" alt="목록에 공유된 즐겨찾기" width="220"><br><sub>Provider 공유: 목록 하트와 개수</sub></td>
+    <td align="center"><img src="docs/screenshots/04_form_darkpattern.png" alt="다크패턴 비교" width="220"><br><sub>다크패턴 예시와 정직한 버전</sub></td>
   </tr>
 </table>
 
@@ -71,11 +71,11 @@
 
 준비물: Flutter 3.44 이상, Node.js 18 이상.
 
-1. **내 저장소로 복사** — GitHub 위쪽 **Use this template** → Create a new repository, 그다음 `git clone`.
-2. **서버 켜기**(터미널 A) — `cd server && npm i && npm run mock` → http://localhost:3000/places
-3. **앱 실행**(터미널 B) — `flutter pub get && flutter run -d chrome` (macOS · Android 에뮬레이터 · 실기기도 가능)
-4. **확인 3종** — `flutter analyze && flutter test && flutter build web` 모두 통과하면 커밋
-5. **첫 커밋** — [docs/goal.md](docs/goal.md)를 채우고, 커밋 마지막 줄에 `AI: 도구 / 받아들임 / 고침 / 버림`
+1. 내 저장소로 복사: GitHub 위쪽 **Use this template** → Create a new repository를 누른 뒤 `git clone`합니다.
+2. 서버 켜기(터미널 A): `cd server && npm i && npm run mock`을 실행하면 http://localhost:3000/places 에서 데이터가 보입니다.
+3. 앱 실행(터미널 B): `flutter pub get && flutter run -d chrome`을 실행합니다. macOS, Android 에뮬레이터, 실기기에서도 돌릴 수 있습니다.
+4. 확인 3종: `flutter analyze && flutter test && flutter build web`이 모두 통과하면 커밋합니다.
+5. 첫 커밋: [docs/goal.md](docs/goal.md)를 채우고, 커밋 마지막 줄에 `AI: 도구 / 받아들임 / 고침 / 버림`을 적습니다.
 
 | 실행 대상 | 서버 주소 | 바꾸는 법 |
 |---|---|---|
@@ -120,7 +120,7 @@ gai3008-final-starter/
 
 </details>
 
-`lib/`는 화면 → ViewModel → Repository 3층, `server/`는 json-server, `docs/`는 가이드 · 프롬프트 · 학습 자료 · 양식입니다.
+`lib/`는 화면 → ViewModel → Repository 3층으로 나뉩니다. `server/`에는 json-server가, `docs/`에는 가이드와 프롬프트, 학습 자료, 양식이 있습니다.
 
 ---
 
@@ -170,28 +170,28 @@ flowchart LR
 | 테스트 | `flutter_test` 위젯 테스트 + 가짜 Repository | `test/` |
 | 배포 | GitHub Actions → GitHub Pages (데모 모드 빌드) | `.github/workflows/pages.yml` |
 
-코드는 **수업에서 배운 기본기만** 씁니다. 외부 패키지는 `provider`, `http` 두 개뿐입니다.
+코드에는 수업에서 배운 기본기만 씁니다. 외부 패키지는 `provider`, `http` 두 개뿐입니다.
 
-1. **3층 구조** — 화면은 서버를 모르고 ViewModel에게 부탁만 합니다. 서버와 이야기하는 곳은 Repository 하나라서, 테스트와 데모 모드는 Repository만 바꿔 끼웁니다.
-2. **상태는 한 곳에서** — 화면은 읽기만 하고, 바꾸기는 ViewModel 메서드로. 바뀌면 `notifyListeners()`.
-3. **4상태를 숨기지 않기** — 로딩 · 오류 · 빈 · 데이터가 모두 화면에 보입니다.
-4. **움직임은 이유가 있을 때만** — 애니메이션은 맥락을 잇는 1개, 그리고 `MediaQuery.disableAnimations`(동작 줄이기)를 존중합니다.
-5. **확인하고 커밋** — `flutter analyze && flutter test && flutter build web`이 통과한 것만 작게 커밋하고, 기록을 지우는 명령(`--force`, `rebase`, `reset --hard`, `--amend`)은 쓰지 않습니다.
+1. 3층 구조: 화면은 서버를 모르고 ViewModel에 요청만 합니다. 서버와 통신하는 곳은 Repository 하나뿐이라서 테스트와 데모 모드에서는 Repository만 바꿔 끼웁니다.
+2. 상태는 한 곳에서: 화면은 상태를 읽기만 하고, 바꿀 때는 ViewModel 메서드를 부릅니다. 상태가 바뀌면 `notifyListeners()`를 호출합니다.
+3. 4상태를 숨기지 않기: 로딩 · 오류 · 빈 · 데이터 상태가 모두 화면에 나타납니다.
+4. 움직임은 이유가 있을 때만: 애니메이션은 화면 사이 맥락을 잇는 1개만 두고, `MediaQuery.disableAnimations`(동작 줄이기)가 켜져 있으면 그대로 따릅니다.
+5. 확인하고 커밋: `flutter analyze && flutter test && flutter build web`이 통과한 변경만 작게 나눠 커밋합니다. 기록을 지우는 명령(`--force`, `rebase`, `reset --hard`, `--amend`)은 쓰지 않습니다.
 
 ---
 
 ## 기말 가이드 v2.3과의 관계
 
-이 템플릿은 기말 가이드 v2.3의 필수 포함 요소(화면 5개 중 3개 이상 동작, Future · async/await, Stateless · Stateful 구분, Form 검증, FutureBuilder 4상태 등)를 **이미 돌아가는 예시**로 깔아 둔 것입니다. 요소 12개 전체와 확인 방법은 [가이드 목차의 필수 요소 표](docs/guide/README.md)에 있습니다. 가이드 v2.3이 "중간고사와 달라지는 점"으로 꼽은 **기말 강조 요소 4가지**와, 이 템플릿에서 그 근거를 어디서 볼 수 있는지는 아래와 같습니다.
+이 템플릿에는 기말 가이드 v2.3의 필수 포함 요소(화면 5개 중 3개 이상 동작, Future · async/await, Stateless · Stateful 구분, Form 검증, FutureBuilder 4상태 등)가 이미 돌아가는 예시로 들어 있습니다. 요소 12개 전체와 확인 방법은 [가이드 목차의 필수 요소 표](docs/guide/README.md)에 있습니다. 가이드 v2.3은 "중간고사와 달라지는 점"으로 기말 강조 요소 4가지를 꼽았습니다. 각 요소를 템플릿 어디에서 확인할 수 있는지는 다음과 같습니다.
 
 | 강조 | 템플릿에서 | 가이드 · 공부 |
 |---|---|---|
-| **① 실제로 도는 앱** | 목록 · 상세 · 폼 3페이지가 json-server로 읽고(GET) 쓰며(POST · PATCH → `server/db.json` 변경), 로딩 · 오류 · 빈 · 데이터 4상태를 보여 줌. 상세에서 즐겨찾기 → 목록 하트가 같이 바뀌는 Provider 공유 | [단계 2](docs/guide/02-model-repository.md) · [단계 3](docs/guide/03-futurebuilder-states.md) · [단계 4](docs/guide/04-provider.md) · [단계 5](docs/guide/05-form-write.md) · [상태 관리](docs/learn/state-management.md) |
-| **② 애니메이션** | 목록 → 상세 `Hero` 1개와 "왜 움직이나" 주석, ☰ → 움직임 줄이기(Reduce Motion) 켜면 즉시 전환 | [단계 6](docs/guide/06-animation-motion.md) · [모션과 접근성](docs/learn/motion-accessibility.md) |
+| **① 실제로 도는 앱** | 목록 · 상세 · 폼 3페이지가 json-server에서 읽고(GET) 씀(POST · PATCH → `server/db.json` 변경). 로딩 · 오류 · 빈 · 데이터 4상태 표시. 상세에서 즐겨찾기를 누르면 목록 하트도 같이 바뀜(Provider 공유) | [단계 2](docs/guide/02-model-repository.md) · [단계 3](docs/guide/03-futurebuilder-states.md) · [단계 4](docs/guide/04-provider.md) · [단계 5](docs/guide/05-form-write.md) · [상태 관리](docs/learn/state-management.md) |
+| **② 애니메이션** | 목록 → 상세 `Hero` 1개와 "왜 움직이나" 주석, ☰ → 움직임 줄이기(Reduce Motion)를 켜면 애니메이션 없이 바로 전환 | [단계 6](docs/guide/06-animation-motion.md) · [모션과 접근성](docs/learn/motion-accessibility.md) |
 | **③ AI 협업** | `AGENTS.md` 규칙, 모든 커밋 마지막 줄 `AI: 도구 / 받아들임 / 고침 / 버림`, 앱 안 AI 제안 카드(미리 준비한 답) | [단계 7](docs/guide/07-ai-collaboration.md) · [프롬프트](docs/prompts/README.md) · [AI 협업 코딩](docs/learn/ai-pair-programming.md) |
-| **④ 다크패턴 1개 있는 설계** | ☰ → 다크패턴 예시 켜면 폼에 "다크패턴 예시"(미리 체크된 선택)와 정직한 버전이 나란히 | [단계 8](docs/guide/08-dark-pattern.md) · [다크패턴과 윤리](docs/learn/dark-patterns-ethics.md) |
+| **④ 다크패턴 1개 있는 설계** | ☰ → 다크패턴 예시를 켜면 폼에 "다크패턴 예시"(미리 체크된 선택)와 정직한 버전이 나란히 보임 | [단계 8](docs/guide/08-dark-pattern.md) · [다크패턴과 윤리](docs/learn/dark-patterns-ethics.md) |
 
-최종 제출(12/23, 태그 `v2.0`)에서는 이 README를 [제출용 README 틀](docs/guide/submission-checklist.md)의 7개 목차로 **내 앱 보고서**로 바꿔 씁니다.
+최종 제출(12/23, 태그 `v2.0`) 때는 이 README를 [제출용 README 틀](docs/guide/submission-checklist.md)의 목차 7개에 맞춰 내 앱 보고서로 바꿔 씁니다.
 
 ---
 
@@ -199,15 +199,15 @@ flowchart LR
 
 - 실명 · 학번 · 연락처를 README, 커밋, `docs/`, `server/db.json`, 스크린샷에 넣지 않습니다. 사용자 리뷰는 "사용자 A"처럼 적습니다.
 - API 키 · 비밀번호를 코드나 커밋에 넣지 않습니다. 한 번 푸시한 비밀은 지워도 기록에 남으니, 키를 바꾸세요.
-- AI 도구에 프롬프트를 보낼 때도 같습니다. 리뷰 원문 속 개인 정보는 지우고 붙여 넣습니다.
+- AI 도구에 프롬프트를 보낼 때도 마찬가지입니다. 리뷰 원문에 든 개인 정보는 지운 뒤 붙여 넣습니다.
 
 ## 기여 · 라이선스 · 고지
 
-- 오류나 개선 제안은 이 저장소의 **Issues**에 남겨 주세요. 수강생은 자기 저장소(템플릿 복사본)에서 작업하고, 이 원본 저장소에 직접 푸시하지 않습니다.
+- 오류나 개선 제안은 이 저장소의 Issues에 남겨 주세요. 수강생은 자기 저장소(템플릿 복사본)에서 작업하고, 이 원본 저장소에 직접 푸시하지 않습니다.
 - 별도의 오픈소스 라이선스 파일은 없습니다. GAI3008-01 수강생은 기말 과제를 위해 자유롭게 복사해 고쳐 쓸 수 있고, 그 밖의 용도로 문서를 다시 쓰려면 Issues로 문의해 주세요.
 - 주차별 강의자료 PDF는 GAI3008-01 수업에서 쓴 자료를 공개한 것입니다. 강의자료 안의 외부 이미지 · 인용은 원 출처 표기를 그대로 두었습니다.
 - 학습 자료의 외부 문서 · 논문 · 영상의 저작권은 각 원저작자에게 있습니다. 이 저장소는 링크와 출처만 소개합니다.
-- 앱 안의 "AI 생성 예시"는 실시간 AI 연동이 아니라 미리 준비한 문구입니다.
+- 앱 안의 "AI 생성 예시"는 AI를 실시간으로 호출하지 않고, 미리 준비한 문구를 보여 줍니다.
 
 ---
 

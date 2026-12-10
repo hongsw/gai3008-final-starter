@@ -29,7 +29,7 @@ sequenceDiagram
     end
 ```
 
-목록 한 번을 읽을 때 오가는 순서입니다. 형식이 틀린 항목은 `fromJson`에서 `null`로 걸러져 앱 전체가 멈추지 않고, 서버가 없으면 예외가 그대로 화면의 오류 상태가 됩니다.
+목록을 한 번 읽을 때 오가는 순서입니다. 형식이 틀린 항목은 `fromJson`에서 `null`로 걸러지므로 앱 전체가 멈추지 않습니다. 서버가 꺼져 있거나 5초 안에 답이 없으면 예외가 그대로 올라와 화면에 오류 상태가 보입니다.
 
 ```dart
 // lib/models/place.dart — 형식이 틀린 항목은 null (앱을 멈추지 않게)
@@ -53,9 +53,9 @@ Future<List<Place>> fetchAll() async {
 }
 ```
 
-- `async`/`await`: 응답을 기다리되 화면은 멈추지 않습니다.
-- `timeout(5초)`: 서버가 대답이 없으면 오류 상태로 넘어갑니다.
-- `utf8.decode(res.bodyBytes)`: 한글이 깨지지 않게 직접 풉니다.
+- `async`/`await`: 응답을 기다리는 동안에도 화면은 멈추지 않습니다.
+- `timeout(5초)`: 서버가 5초 안에 대답하지 않으면 오류 상태로 넘어갑니다.
+- `utf8.decode(res.bodyBytes)`: 응답 바이트를 UTF-8로 직접 풀어 한글이 깨지지 않게 합니다.
 
 **내 앱으로 바꿀 곳** (이 순서대로)
 1. `server/db.json`과 `server/db.seed.json`의 `places` → 내 데이터 이름(예: `memos`, `todos`)
@@ -64,11 +64,11 @@ Future<List<Place>> fetchAll() async {
 4. `lib/data/memory_place_repository.dart`의 `demoPlaces`, `test/fakes.dart`의 `samplePlaces`
 
 **스스로 확인**
-- [ ] `curl http://localhost:3000/<내 데이터>`가 JSON 배열을 준다
+- [ ] `curl http://localhost:3000/<내 데이터>`을 실행하면 JSON 배열이 나온다
 - [ ] 앱 목록에 내 데이터가 보인다
-- [ ] `db.json`에 필드 하나를 일부러 빼도 앱이 멈추지 않는다 (그 항목만 빠짐)
+- [ ] `db.json`의 한 항목에서 필드 하나를 일부러 빼도 앱이 멈추지 않고, 그 항목만 목록에서 빠진다
 
-**흔한 실수**: `fromJson`에서 `json['rating'] as int`처럼 강제 변환 → 값이 없거나 `4.5`이면 앱 전체가 빨간 화면. `is` 검사와 기본값을 쓰세요.
+**흔한 실수**: `fromJson`에서 `json['rating'] as int`처럼 강제로 변환하면, 값이 없거나 `4.5`일 때 앱 전체가 빨간 오류 화면으로 바뀝니다. `is`로 타입을 검사하고 기본값을 쓰세요.
 
 ## 강의자료 다시 보기 (연관 주제)
 

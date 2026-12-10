@@ -19,7 +19,7 @@ flowchart TB
     end
 ```
 
-한 화면에서 바꾼 값이 `notifyListeners()` 한 번으로 그 값을 `watch`하는 모든 화면에 퍼집니다. 그 화면 안에서만 쓰는 값(입력 중 글자, 저장 중 여부)은 Provider가 아니라 `setState`에 둡니다.
+상세 화면에서 ♡를 누르면 ViewModel이 `notifyListeners()`를 한 번 부르고, 그 값을 `watch`하는 모든 화면(목록 · 상세)이 다시 그려집니다. 입력 중 글자나 저장 중 여부처럼 한 화면 안에서만 쓰는 값은 Provider에 넣지 말고 `setState`로 다룹니다.
 
 ```dart
 // lib/main.dart — 앱 맨 위에 한 번 올린다
@@ -46,15 +46,15 @@ final vm = context.watch<PlaceViewModel>();          // 바뀌면 다시 그림
 context.read<PlaceViewModel>().save(draft, isNew: _isNew); // 한 번 부르기만
 ```
 
-**Stateless · Stateful 구분 기준**: 앱 전체가 같이 봐야 하는 값(즐겨찾기)은 **Provider**, 그 화면 안에서만 바뀌는 값(입력 중인 글자, 저장 중 여부)은 **StatefulWidget의 setState**. 목록 화면은 스스로 가진 상태가 없어서 `StatelessWidget`입니다.
+**Stateless · Stateful 구분 기준**: 앱 전체가 같이 봐야 하는 값(즐겨찾기)은 Provider에, 그 화면 안에서만 바뀌는 값(입력 중인 글자, 저장 중 여부)은 StatefulWidget의 setState에 둡니다. 목록 화면은 스스로 가진 상태가 없어서 `StatelessWidget`입니다.
 
-**내 앱으로 바꿀 곳**: 내 앱에서 "두 화면이 같이 봐야 하는 값" 하나를 정하세요. 예: 장바구니 개수, 완료한 할 일 수, 선택한 테마.
+**내 앱으로 바꿀 곳**: 두 화면이 같이 봐야 하는 값을 내 앱에서 하나 정하세요. 예: 장바구니 개수, 완료한 할 일 수, 선택한 테마.
 
 **스스로 확인**
-- [ ] 상세에서 즐겨찾기 → 뒤로 → 목록의 하트와 위쪽 숫자가 바뀌어 있다
+- [ ] 상세에서 즐겨찾기를 누르고 뒤로 가면 목록의 하트와 위쪽 숫자가 바뀌어 있다
 - [ ] `test/place_list_test.dart`의 첫 테스트가 이 흐름을 확인한다
 
-**흔한 실수**: 버튼의 `onPressed` 안에서 `context.watch`를 쓰기 → 오류. 이벤트 안에서는 `context.read`입니다. 또 `notifyListeners()`를 빼먹으면 값은 바뀌었는데 화면이 그대로입니다.
+**흔한 실수**: 버튼의 `onPressed` 안에서 `context.watch`를 쓰면 오류가 납니다. 이벤트 안에서는 `context.read`를 씁니다. `notifyListeners()`를 빼먹으면 값은 바뀌었는데 화면은 그대로입니다.
 
 > 즐겨찾기는 메모리에만 있어 앱을 끄면 사라집니다. 모델에 `favorite` 필드를 넣고 `toggleFavorite`에서 `_repo.update(...)`(PATCH)를 부르면 서버에 남습니다(자유 확장 거리).
 

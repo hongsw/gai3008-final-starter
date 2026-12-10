@@ -25,7 +25,7 @@ stateDiagram-v2
     Data --> Loading: 저장 후 load()
 ```
 
-FutureBuilder가 보는 Future 하나가 4상태 중 어디로 갈지 정합니다. 어느 상태에서든 `load()`를 다시 부르면 로딩으로 돌아가므로, Future는 `build()`가 아니라 ViewModel에서 만듭니다.
+FutureBuilder가 지켜보는 Future 하나의 결과에 따라 4상태 중 하나가 화면에 보입니다. 어느 상태에서든 `load()`를 다시 부르면 새 Future가 만들어지고 로딩으로 돌아갑니다. 그래서 Future는 `build()` 안이 아니라 ViewModel에서 만듭니다.
 
 ```dart
 // lib/screens/place_list_screen.dart
@@ -53,14 +53,14 @@ void load() {
 }
 ```
 
-**내 앱으로 바꿀 곳**: `lib/widgets/state_views.dart`의 문구. 오류 화면에는 "무엇이 잘못됐는지 + 다시 시도", 빈 화면에는 "다음에 할 일"을 내 앱 말투로.
+**내 앱으로 바꿀 곳**: `lib/widgets/state_views.dart`의 문구를 내 앱 말투로 바꿉니다. 오류 화면에는 무엇이 잘못됐는지와 "다시 시도"를, 빈 화면에는 다음에 할 일을 적습니다.
 
 **스스로 확인**
-- [ ] ☰ → 데모 상태: 느리게 / 오류 내기 / 빈 목록 / 정상을 차례로 캡처 (4장)
-- [ ] 또는 `flutter run -d chrome --dart-define=DEMO_STATE=error`
-- [ ] 오류 화면의 "다시 시도"를 누르면 다시 불러온다
+- [ ] ☰ → 데모 상태에서 느리게 / 오류 내기 / 빈 목록 / 정상을 차례로 골라 캡처 4장을 남긴다
+- [ ] 또는 `flutter run -d chrome --dart-define=DEMO_STATE=error`로 실행해 같은 상태를 띄운다
+- [ ] 오류 화면의 "다시 시도"를 누르면 로딩 화면이 보인 뒤 목록을 다시 불러온다
 
-**흔한 실수**: `build()` 안에서 `future: repo.fetchAll()`을 직접 쓰기. 화면이 다시 그려질 때마다 요청이 또 나가서 로딩이 끝나지 않는 것처럼 보입니다. Future는 ViewModel에서 한 번 만들어 둡니다.
+**흔한 실수**: `build()` 안에 `future: repo.fetchAll()`을 직접 쓰면 화면이 다시 그려질 때마다 요청이 또 나가서, 로딩이 끝나지 않는 것처럼 보입니다. Future는 ViewModel에서 한 번 만들어 두세요.
 
 ## 강의자료 다시 보기 (연관 주제)
 

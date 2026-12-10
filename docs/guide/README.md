@@ -2,7 +2,7 @@
 
 > [저장소 README](../../README.md) | [프롬프트 40개](../prompts/README.md) | [더 공부하기](../learn/README.md) | [강의자료](../learn/lectures/README.md) | [막힐 때](troubleshooting.md) | [제출 체크리스트](submission-checklist.md)
 
-이 폴더는 예시 앱 "가 볼 곳"을 **내 중간고사 앱으로 바꿔 가며** 기말 필수 요소를 하나씩 채우는 **단계 1~10 안내서**입니다. 단계마다 한 파일이고, 각 파일 맨 위에서 그 단계의 프롬프트 4종(기획 · 구현 · 검증 · 리뷰)과 더 공부할 자료로 바로 갈 수 있습니다. 코드는 **수업에서 배운 기본기만** 씁니다: StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form/TextFormField validator, Navigator.push, Hero + MediaQuery.disableAnimations. 패키지는 `provider`, `http` 두 개뿐입니다.
+예시 앱 "가 볼 곳"을 내 중간고사 앱으로 바꿔 가며 기말 필수 요소를 하나씩 채우는 단계 1~10 안내서입니다. 단계마다 파일이 하나씩 있고, 파일 맨 위 링크로 그 단계의 프롬프트 4종(기획 · 구현 · 검증 · 리뷰)과 더 공부할 자료에 바로 갈 수 있습니다. 코드에는 수업에서 배운 기본기만 씁니다: StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form/TextFormField validator, Navigator.push, Hero + MediaQuery.disableAnimations. 패키지는 `provider`, `http` 두 개뿐입니다.
 
 ---
 
@@ -31,7 +31,7 @@ gantt
     단계 7 AI 협업 기록 :s7, 2026-12-10, 14d
 ```
 
-권장 순서일 뿐 날짜는 내 상황에 맞게 옮겨도 됩니다. 단계 7(AI 기록)은 따로 하는 일이 아니라 **모든 커밋**에 붙고, 태그 `v2.0`은 12/23에 마지막으로 빌드가 성공한 커밋에 답니다.
+위 순서는 권장안이므로 날짜는 내 상황에 맞게 옮겨도 됩니다. 단계 7(AI 기록)은 따로 날을 잡지 않고 모든 커밋에 붙입니다. 태그 `v2.0`은 12/23에 마지막으로 빌드가 성공한 커밋에 답니다.
 
 ---
 
@@ -64,7 +64,7 @@ flutter analyze && flutter test && flutter build web
 | 실기기 (같은 Wi-Fi) | `http://<PC IP>:3000` | `flutter run --dart-define=API_BASE=http://192.168.0.10:3000` |
 | 서버 없이 (데모 모드) | 없음 | `flutter run -d chrome --dart-define=DEMO=true` |
 
-> 데모 모드는 구경용입니다. 필수 요소 "json-server 읽기·쓰기"는 json-server로 확인하세요.
+> 데모 모드는 구경용입니다. 필수 요소 "json-server 읽기·쓰기"는 json-server를 켜고 확인하세요.
 
 규칙 문서: [AGENTS.md](../../AGENTS.md) · 목표 양식: [docs/goal.md](../goal.md) · 화면 메뉴: [docs/menu.md](../menu.md) · 진행 기록: [docs/progress.md](../progress.md)
 
@@ -72,7 +72,7 @@ flutter analyze && flutter test && flutter build web
 
 ## 1. 필수 요소 한눈에 보기
 
-가이드 v2.3의 필수 포함 요소와 기말 강조 요소 4가지(① 실제로 도는 앱 ② 애니메이션 ③ AI 협업 ④ 다크패턴 1개 있는 설계)를 **내가 꼭 해야 할 일**로 풀었습니다. 표의 "확인 방법"을 직접 해 보고, 되면 커밋하세요.
+가이드 v2.3의 필수 포함 요소와 기말 강조 요소 4가지(① 실제로 도는 앱 ② 애니메이션 ③ AI 협업 ④ 다크패턴 1개 있는 설계)를 내가 해야 할 일로 풀었습니다. 줄마다 "확인 방법"을 직접 해 보고, 되면 커밋하세요.
 
 | # | 필수 요소 | 왜 필요한가 | 템플릿의 어느 파일 | 확인 방법 |
 |---|---|---|---|---|
@@ -82,8 +82,8 @@ flutter analyze && flutter test && flutter build web
 | 4 | Form · 입력 검증 | 잘못된 값이 서버에 들어가지 않게 | [`lib/screens/place_form_screen.dart`](../../lib/screens/place_form_screen.dart) | 빈 칸 저장 → 빨간 안내, 저장 안 됨 |
 | 5 | FutureBuilder 4상태 | 사용자가 지금 무슨 일이 일어나는지 알게 | [`lib/screens/place_list_screen.dart`](../../lib/screens/place_list_screen.dart) | ☰ → 데모 상태로 로딩·오류·빈·데이터 캡처 4장 |
 | 6 | Provider로 두 화면 상태 공유 | 한 곳에서 바꾸면 모든 화면이 같이 바뀌게 | [`lib/viewmodels/place_view_model.dart`](../../lib/viewmodels/place_view_model.dart) | 상세에서 즐겨찾기 → 목록 하트·숫자 변경 |
-| 7 | json-server 읽기·쓰기 | 진짜 데이터가 오가는 앱 | [`server/`](../../server/), `HttpPlaceRepository` | 앱에서 추가 → `server/db.json`이 바뀜 |
-| 8 | 애니메이션 1개 + Reduce Motion | 맥락을 잇되, 움직임이 불편한 사람을 배려 | [`lib/widgets/motion.dart`](../../lib/widgets/motion.dart), 목록·상세의 `Hero` | ☰ → 움직임 줄이기 켜면 전환이 즉시 |
+| 7 | json-server 읽기·쓰기 | 서버와 데이터를 실제로 주고받는 앱 | [`server/`](../../server/), `HttpPlaceRepository` | 앱에서 추가 → `server/db.json`이 바뀜 |
+| 8 | 애니메이션 1개 + 동작 줄이기(Reduce Motion) | 화면 사이 맥락을 잇고, 움직임이 불편한 사람도 배려 | [`lib/widgets/motion.dart`](../../lib/widgets/motion.dart), 목록·상세의 `Hero` | ☰ → 움직임 줄이기 켜면 전환이 즉시 |
 | 9 | AI 협업 기록 | 무엇을 받아들이고 고치고 버렸는지가 평가 증거 | [`AGENTS.md`](../../AGENTS.md), 커밋 마지막 줄 | `git log`에서 모든 커밋 끝에 `AI:` 줄 |
 | 10 | 다크패턴 1개 설계 + 정직한 비교 | 사용자를 속이는 설계를 알아보고 피하는 능력 | [`lib/widgets/dark_pattern_demo.dart`](../../lib/widgets/dark_pattern_demo.dart) | 기본 꺼짐, ☰ → 켜면 폼에 나쁜 예·정직한 예 |
 | 11 | 설계 설명 (아키텍처·데이터 흐름) | 코드를 "그리고 설명"할 수 있어야 발표가 됨 | [단계 1](01-run-structure.md)·[단계 2](02-model-repository.md) 그림 | 화면 값 하나를 골라 화살표로 출처 설명 |
@@ -102,7 +102,7 @@ flutter analyze && flutter test && flutter build web
 | 3 | 로딩 · 오류 · 빈 · 데이터 4상태를 모두 보여 주기 | [FutureBuilder 4상태](03-futurebuilder-states.md) | [step03](../prompts/step03.md) | [비동기와 네트워킹](../learn/async-networking.md) |
 | 4 | 한 곳에서 바꾼 값이 두 화면에 같이 반영되게 | [Provider로 상태 공유](04-provider.md) | [step04](../prompts/step04.md) | [상태 관리](../learn/state-management.md) |
 | 5 | 입력을 검증하고 서버에 추가(POST) · 수정(PATCH) | [폼 검증과 쓰기 (POST · PATCH)](05-form-write.md) | [step05](../prompts/step05.md) | [폼과 입력 검증](../learn/forms-validation.md) · [REST와 json-server](../learn/rest-json-server.md) |
-| 6 | 맥락을 잇는 전환 1개 + 움직임 줄이기 존중 | [화면 전환 애니메이션 + 동작 줄이기](06-animation-motion.md) | [step06](../prompts/step06.md) | [모션과 접근성](../learn/motion-accessibility.md) |
+| 6 | 맥락을 잇는 전환 1개 + 동작 줄이기 설정 존중 | [화면 전환 애니메이션 + 동작 줄이기](06-animation-motion.md) | [step06](../prompts/step06.md) | [모션과 접근성](../learn/motion-accessibility.md) |
 | 7 | 모든 커밋에 AI 받아들임 · 고침 · 버림 기록 | [AI 협업 기록](07-ai-collaboration.md) | [step07](../prompts/step07.md) | [AI 협업 코딩](../learn/ai-pair-programming.md) · [Git과 버전 관리](../learn/git-versioning.md) |
 | 8 | 다크패턴 1개를 표시 · 비교 · 설명과 함께 설계 | [다크패턴 1개 설계](08-dark-pattern.md) | [step08](../prompts/step08.md) | [다크패턴과 윤리](../learn/dark-patterns-ethics.md) · [UX 휴리스틱](../learn/ux-heuristics.md) |
 | 9 | 확인 3종 통과 후 태그로 빌드 성공 지점 남기기 | [테스트 · 빌드 · 태그](09-test-build-tag.md) | [step09](../prompts/step09.md) | [테스트와 빌드](../learn/testing.md) · [Git과 버전 관리](../learn/git-versioning.md) |
@@ -112,15 +112,15 @@ flutter analyze && flutter test && flutter build web
 
 ### 각 단계 읽는 순서
 
-모든 단계 파일은 같은 순서로 되어 있습니다. 그림은 GitHub에서 바로 그려지는 Mermaid이고, 코드는 실제 파일에서 짧게 뽑았습니다.
+단계 파일은 모두 아래 순서를 따릅니다. 그림은 GitHub에서 바로 그려지는 Mermaid이고, 코드는 실제 파일에서 짧게 뽑았습니다.
 
-1. **목표** — 이 단계가 끝나면 할 수 있어야 하는 것 한 줄
-2. **그림** — Mermaid로 그린 구조 · 흐름 · 상태
-3. **핵심 코드** — 실제 파일에서 뽑은 짧은 발췌와 설명
-4. **내 앱으로 바꿀 곳** — 템플릿에서 고쳐야 할 파일과 자리
-5. **스스로 확인** — 직접 해 보고 체크하는 목록
-6. **흔한 실수** — 자주 막히는 지점
-7. **프롬프트 4종 링크** — 기획 · 구현 · 검증 · 리뷰 ([docs/prompts/](../prompts/README.md))
+1. **목표**: 이 단계가 끝나면 할 수 있어야 하는 것 한 줄
+2. **그림**: Mermaid로 그린 구조 · 흐름 · 상태
+3. **핵심 코드**: 실제 파일에서 뽑은 짧은 발췌와 설명
+4. **내 앱으로 바꿀 곳**: 템플릿에서 고쳐야 할 파일과 자리
+5. **스스로 확인**: 직접 해 보고 체크하는 목록
+6. **흔한 실수**: 자주 막히는 지점
+7. **프롬프트 4종 링크**: 기획 · 구현 · 검증 · 리뷰 ([docs/prompts/](../prompts/README.md))
 
 ---
 

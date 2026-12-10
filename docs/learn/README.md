@@ -1,13 +1,13 @@
 # 스스로 공부 지도 — 학습 자료 모음
 
-가이드([docs/guide](../guide/README.md))가 "무엇을 만들지"라면, 이 폴더는 "왜 그렇게 만드는지"를 스스로 찾아 읽는 곳입니다. 모든 자료는 공식 문서 · 공식 영상 · 서지를 확인한 논문만 모았습니다(2026-12 링크 확인).
+가이드([docs/guide](../guide/README.md))에는 무엇을 만들지가 적혀 있고, 이 폴더에는 왜 그렇게 만드는지 스스로 찾아 읽을 자료를 모았습니다. 공식 문서와 공식 영상, 서지를 확인한 논문만 골랐습니다(2026-12 링크 확인).
 
 ## 공부하는 법
 
 1. **공식 문서 먼저.** docs.flutter.dev · api.flutter.dev · dart.dev · pub.dev가 1순위입니다. 블로그 글과 AI 답은 버전이 다를 수 있습니다.
-2. **바로 실습.** 읽은 예제를 따라 친 뒤, 템플릿의 같은 코드(각 주제 문서에 경로를 적어 둠)와 비교합니다. 차이가 보이면 그게 공부할 거리입니다.
-3. **논문은 마지막에, 근거로.** 단계 7(AI 협업) · 8(다크패턴) · 10(사용자 리뷰)의 고찰을 쓸 때 "내 경험이 연구와 같은가 · 다른가"를 한 줄로 비교합니다. 초록 · 결론 · 그림부터 읽어도 충분합니다.
-4. **출처 확인하는 법.** 링크가 공식 도메인인지, 글에 날짜 · 버전이 있는지 봅니다. 논문은 DOI(`https://doi.org/...`)나 arXiv 번호로 찾아 제목 · 저자 · 연도가 맞는지 확인합니다. json-server처럼 버전이 갈리는 도구는 **템플릿 버전(0.17.4)** 문서를 봅니다.
+2. **바로 실습.** 읽은 예제를 따라 친 뒤 템플릿의 같은 코드(각 주제 문서에 경로를 적어 둠)와 비교합니다. 다른 부분이 보이면 그 부분부터 찾아 읽습니다.
+3. **논문은 마지막에, 근거로.** 단계 7(AI 협업) · 8(다크패턴) · 10(사용자 리뷰)의 고찰을 쓸 때 "내 경험이 연구와 같은가 · 다른가"를 한 줄로 비교합니다. 초록과 결론, 그림만 먼저 읽어도 됩니다.
+4. **출처 확인하는 법.** 링크가 공식 도메인인지, 글에 날짜 · 버전이 있는지 봅니다. 논문은 DOI(`https://doi.org/...`)나 arXiv 번호로 찾아 제목 · 저자 · 연도가 맞는지 확인합니다. json-server처럼 버전마다 사용법이 다른 도구는 템플릿 버전(0.17.4) 문서를 봅니다.
 5. **AI 답을 출처로 쓰지 않기.** AI가 알려 준 내용은 공식 문서나 논문에서 다시 찾아 확인한 뒤 그 원문을 인용합니다. AI가 말한 논문 · 링크는 실제로 없을 수 있습니다. AI 답과 공식 문서가 다르면 공식 문서를 따릅니다(`AGENTS.md` 6절).
 
 ```mermaid
@@ -38,22 +38,22 @@ flowchart LR
 
 ## 수업 강의자료 다시 보기
 
-외부 자료를 읽기 전에, 수업에서 본 슬라이드를 먼저 다시 보는 것도 좋습니다. 1~7주 · 11~14주 강의자료와 위젯 치트시트, 기말 가이드 v2.3 PDF를 [lectures/](lectures/README.md)에 모았습니다(주차 · 주제 · 쪽수 · 관련 단계 표). 가이드 각 단계 아래 "강의자료 다시 보기"에는 관련 주차의 쪽 번호가 링크되어 있습니다.
+1~7주 · 11~14주 강의자료와 위젯 치트시트, 기말 가이드 v2.3 PDF를 [lectures/](lectures/README.md)에 모으고 주차 · 주제 · 쪽수 · 관련 단계를 표로 정리했습니다. 외부 자료를 읽기 전에 수업 슬라이드부터 다시 펴 보세요. 가이드 각 단계 아래 "강의자료 다시 보기"에서 쪽 번호를 누르면 관련 주차 PDF의 그 쪽이 열립니다.
 
 ## 단계별로 읽을 자료
 
-각 단계에서 하나만 읽는다면 굵은 글씨부터.
+단계마다 하나만 읽는다면 굵은 글씨로 표시한 자료를 읽으세요.
 
-- **단계 1. 실행과 3층 구조** ([가이드](../guide/01-run-structure.md)) — **[Building user interfaces with Flutter](https://docs.flutter.dev/ui)**, [Adding interactivity](https://docs.flutter.dev/ui/interactivity), [Guide to app architecture](https://docs.flutter.dev/app-architecture/guide) → [flutter-basics](flutter-basics.md)
-- **단계 2. 모델과 Repository (GET)** ([가이드](../guide/02-model-repository.md)) — **[Fetch data from the internet](https://docs.flutter.dev/cookbook/networking/fetch-data)**, [async/await](https://dart.dev/libraries/async/async-await), [json-server v0.17.4](https://github.com/typicode/json-server/tree/v0.17.4) → [async-networking](async-networking.md), [rest-json-server](rest-json-server.md)
-- **단계 3. FutureBuilder 4상태** ([가이드](../guide/03-futurebuilder-states.md)) — **[FutureBuilder class](https://api.flutter.dev/flutter/widgets/FutureBuilder-class.html)**, [AsyncSnapshot class](https://api.flutter.dev/flutter/widgets/AsyncSnapshot-class.html), [FutureBuilder 영상](https://www.youtube.com/watch?v=ek8ZPdWj4Qo) → [async-networking](async-networking.md)
-- **단계 4. Provider로 상태 공유** ([가이드](../guide/04-provider.md)) — **[Simple app state management](https://docs.flutter.dev/data-and-backend/state-mgmt/simple)**, [ephemeral vs app state](https://docs.flutter.dev/data-and-backend/state-mgmt/ephemeral-vs-app), [provider](https://pub.dev/packages/provider) → [state-management](state-management.md)
-- **단계 5. 폼 검증과 쓰기 (POST · PATCH)** ([가이드](../guide/05-form-write.md)) — **[Build a form with validation](https://docs.flutter.dev/cookbook/forms/validation)**, [Send data](https://docs.flutter.dev/cookbook/networking/send-data), [HTTP 요청 메서드](https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Methods) → [forms-validation](forms-validation.md), [rest-json-server](rest-json-server.md)
-- **단계 6. 화면 전환 애니메이션 + 동작 줄이기** ([가이드](../guide/06-animation-motion.md)) — **[Hero animations](https://docs.flutter.dev/ui/animations/hero-animations)**, [MediaQuery.disableAnimationsOf](https://api.flutter.dev/flutter/widgets/MediaQuery/disableAnimationsOf.html), [WCAG SC 2.3.3](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html) → [motion-accessibility](motion-accessibility.md)
-- **단계 7. AI 협업 기록** ([가이드](../guide/07-ai-collaboration.md)) — **[Prather 외 2023](https://doi.org/10.1145/3617367)**, [Barke 외 2023](https://arxiv.org/abs/2206.15000), [git-interpret-trailers](https://git-scm.com/docs/git-interpret-trailers) → [ai-pair-programming](ai-pair-programming.md), [git-versioning](git-versioning.md)
-- **단계 8. 다크패턴 1개 설계** ([가이드](../guide/08-dark-pattern.md)) — **[Deceptive Patterns 유형 목록](https://www.deceptive.design/types)**, [Gray 외 2018](https://doi.org/10.1145/3173574.3174108), [공정위 가이드라인](https://eiec.kdi.re.kr/policy/materialView.do?num=287835), [10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) → [dark-patterns-ethics](dark-patterns-ethics.md), [ux-heuristics](ux-heuristics.md)
-- **단계 9. 테스트 · 빌드 · 태그** ([가이드](../guide/09-test-build-tag.md)) — **[An introduction to widget testing](https://docs.flutter.dev/cookbook/testing/widget/introduction)**, [Pro Git 2.6 태그](https://git-scm.com/book/ko/v2/Git%EC%9D%98-%EA%B8%B0%EC%B4%88-%ED%83%9C%EA%B7%B8), [유의적 버전](https://semver.org/lang/ko/) → [testing](testing.md), [git-versioning](git-versioning.md)
-- **단계 10. 화면 4 · 5 확장** ([가이드](../guide/10-screens-4-5.md)) — **[Thinking Aloud](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/)**, [How to Conduct a Heuristic Evaluation](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/), [Creating your product page](https://developer.apple.com/app-store/product-page/) → [ux-heuristics](ux-heuristics.md), [app-release](app-release.md)
+- 단계 1. 실행과 3층 구조 ([가이드](../guide/01-run-structure.md)): **[Building user interfaces with Flutter](https://docs.flutter.dev/ui)**, [Adding interactivity](https://docs.flutter.dev/ui/interactivity), [Guide to app architecture](https://docs.flutter.dev/app-architecture/guide) → [flutter-basics](flutter-basics.md)
+- 단계 2. 모델과 Repository (GET) ([가이드](../guide/02-model-repository.md)): **[Fetch data from the internet](https://docs.flutter.dev/cookbook/networking/fetch-data)**, [async/await](https://dart.dev/libraries/async/async-await), [json-server v0.17.4](https://github.com/typicode/json-server/tree/v0.17.4) → [async-networking](async-networking.md), [rest-json-server](rest-json-server.md)
+- 단계 3. FutureBuilder 4상태 ([가이드](../guide/03-futurebuilder-states.md)): **[FutureBuilder class](https://api.flutter.dev/flutter/widgets/FutureBuilder-class.html)**, [AsyncSnapshot class](https://api.flutter.dev/flutter/widgets/AsyncSnapshot-class.html), [FutureBuilder 영상](https://www.youtube.com/watch?v=ek8ZPdWj4Qo) → [async-networking](async-networking.md)
+- 단계 4. Provider로 상태 공유 ([가이드](../guide/04-provider.md)): **[Simple app state management](https://docs.flutter.dev/data-and-backend/state-mgmt/simple)**, [ephemeral vs app state](https://docs.flutter.dev/data-and-backend/state-mgmt/ephemeral-vs-app), [provider](https://pub.dev/packages/provider) → [state-management](state-management.md)
+- 단계 5. 폼 검증과 쓰기 (POST · PATCH) ([가이드](../guide/05-form-write.md)): **[Build a form with validation](https://docs.flutter.dev/cookbook/forms/validation)**, [Send data](https://docs.flutter.dev/cookbook/networking/send-data), [HTTP 요청 메서드](https://developer.mozilla.org/ko/docs/Web/HTTP/Reference/Methods) → [forms-validation](forms-validation.md), [rest-json-server](rest-json-server.md)
+- 단계 6. 화면 전환 애니메이션 + 동작 줄이기 ([가이드](../guide/06-animation-motion.md)): **[Hero animations](https://docs.flutter.dev/ui/animations/hero-animations)**, [MediaQuery.disableAnimationsOf](https://api.flutter.dev/flutter/widgets/MediaQuery/disableAnimationsOf.html), [WCAG SC 2.3.3](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html) → [motion-accessibility](motion-accessibility.md)
+- 단계 7. AI 협업 기록 ([가이드](../guide/07-ai-collaboration.md)): **[Prather 외 2023](https://doi.org/10.1145/3617367)**, [Barke 외 2023](https://arxiv.org/abs/2206.15000), [git-interpret-trailers](https://git-scm.com/docs/git-interpret-trailers) → [ai-pair-programming](ai-pair-programming.md), [git-versioning](git-versioning.md)
+- 단계 8. 다크패턴 1개 설계 ([가이드](../guide/08-dark-pattern.md)): **[Deceptive Patterns 유형 목록](https://www.deceptive.design/types)**, [Gray 외 2018](https://doi.org/10.1145/3173574.3174108), [공정위 가이드라인](https://eiec.kdi.re.kr/policy/materialView.do?num=287835), [10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) → [dark-patterns-ethics](dark-patterns-ethics.md), [ux-heuristics](ux-heuristics.md)
+- 단계 9. 테스트 · 빌드 · 태그 ([가이드](../guide/09-test-build-tag.md)): **[An introduction to widget testing](https://docs.flutter.dev/cookbook/testing/widget/introduction)**, [Pro Git 2.6 태그](https://git-scm.com/book/ko/v2/Git%EC%9D%98-%EA%B8%B0%EC%B4%88-%ED%83%9C%EA%B7%B8), [유의적 버전](https://semver.org/lang/ko/) → [testing](testing.md), [git-versioning](git-versioning.md)
+- 단계 10. 화면 4 · 5 확장 ([가이드](../guide/10-screens-4-5.md)): **[Thinking Aloud](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/)**, [How to Conduct a Heuristic Evaluation](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/), [Creating your product page](https://developer.apple.com/app-store/product-page/) → [ux-heuristics](ux-heuristics.md), [app-release](app-release.md)
 
 ## 논문 모음 (19편)
 
@@ -81,6 +81,6 @@ flowchart LR
 | Mozannar, Bansal, Fourney, Horvitz | 2024 | Reading Between the Lines: Modeling User Behavior and Costs in AI-Assisted Programming | CHI 2024 | [DOI](https://doi.org/10.1145/3613904.3641936) · [arXiv](https://arxiv.org/abs/2210.14306) | [AI 협업](ai-pair-programming.md) |
 | Denny 외 | 2024 | Computing Education in the Era of Generative AI | Communications of the ACM | [DOI](https://doi.org/10.1145/3624720) · [arXiv](https://arxiv.org/abs/2306.02608) | [AI 협업](ai-pair-programming.md) |
 
-공식 보고서 · 규제 자료(논문 아님): [OECD Dark commercial patterns (2022)](https://doi.org/10.1787/44f5e846-en), [공정위 다크패턴 가이드라인 (2026)](https://eiec.kdi.re.kr/policy/materialView.do?num=287835) — [dark-patterns-ethics](dark-patterns-ethics.md) 참고.
+논문이 아닌 공식 보고서 · 규제 자료로는 [OECD Dark commercial patterns (2022)](https://doi.org/10.1787/44f5e846-en)와 [공정위 다크패턴 가이드라인 (2026)](https://eiec.kdi.re.kr/policy/materialView.do?num=287835)이 있습니다. 두 자료는 [dark-patterns-ethics](dark-patterns-ethics.md)에서 다룹니다.
 
 ⓒ 2026 Baryon Labs · 연세대학교 GAI3008-01 교육자료
