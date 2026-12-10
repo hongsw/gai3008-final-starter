@@ -46,6 +46,14 @@ AI: Claude / 모델 클래스 초안 받아들임 / 필드 이름 고침 / 샘�
 
 **흔한 실수**: 마지막 날 한 번에 몰아 커밋하기. 가이드는 "마지막에 한 번에 올린 커밋은 과정으로 보지 않는다"고 합니다. 빌드가 될 때마다 작게 커밋하세요. `--force`, `rebase`, `reset --hard`, `--amend`는 쓰지 않습니다.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [7주 강의자료 p.35](../learn/lectures/W07-midterm-json-server.pdf#page=35) — prompt-log: 요청 · AI 결과 · 내 판단 · 이유 네 칸 한 줄
+- [7주 강의자료 p.42](../learn/lectures/W07-midterm-json-server.pdf#page=42) — AI와의 협업 기록은 설계 근거(Design Rationale)다: 질문 · 선택지 · 기준
+- [7주 강의자료 p.31](../learn/lectures/W07-midterm-json-server.pdf#page=31) — AI 가드레일 AGENTS.md
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step07.md](../prompts/step07.md)
 
 ---

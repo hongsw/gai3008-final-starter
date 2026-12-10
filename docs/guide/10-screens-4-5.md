@@ -71,6 +71,14 @@ routes: {
 
 **흔한 실수**: 새 패키지(지도, 차트)부터 넣기. 기본 위젯으로 먼저 돌게 하고 커밋한 뒤 확장하세요.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [기말 가이드 v2.3 p.1–2](../learn/lectures/W15-final-guide-v2.3.pdf#page=1) — 화면 5개(그중 3개 이상 동작) · 최소 기술 · 제출 일정
+- [14주 기말 안내 p.4](../learn/lectures/W14-final-guide.pdf#page=4) — 공통 코어 7개
+- [14주 기말 안내 p.6](../learn/lectures/W14-final-guide.pdf#page=6) — 메뉴 고르기: 고른 이유가 발표 근거다
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step10.md](../prompts/step10.md)
 
 마지막 단계입니다. 제출 전에 [12/23 제출 체크리스트](submission-checklist.md)를 확인하세요.

@@ -66,6 +66,13 @@ if (_isNew && showDark) ...[
 
 **흔한 실수**: 다크패턴만 만들고 비교·설명을 빼기, 또는 2개 이상 넣기. 딱 1개, 표시, 비교, 설명이 한 세트입니다.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [기말 가이드 v2.3 p.2](../learn/lectures/W15-final-guide-v2.3.pdf#page=2) — 다크패턴 6유형 중 1개를 "다크패턴 예시"로 표시하고 정직한 버전과 나란히 비교
+- [6주 강의자료 p.46](../learn/lectures/W06-design-guide-ai-code.pdf#page=46) — 닐슨 사용성 10원칙: 다크패턴이 어기는 원칙을 이름으로 말할 때
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step08.md](../prompts/step08.md)
 
 ---

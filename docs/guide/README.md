@@ -1,6 +1,6 @@
 # 가이드 목차 — 단계 1~10
 
-> [저장소 README](../../README.md) | [프롬프트 40개](../prompts/README.md) | [더 공부하기](../learn/README.md) | [막힐 때](troubleshooting.md) | [제출 체크리스트](submission-checklist.md)
+> [저장소 README](../../README.md) | [프롬프트 40개](../prompts/README.md) | [더 공부하기](../learn/README.md) | [강의자료](../learn/lectures/README.md) | [막힐 때](troubleshooting.md) | [제출 체크리스트](submission-checklist.md)
 
 이 폴더는 예시 앱 "가 볼 곳"을 **내 중간고사 앱으로 바꿔 가며** 기말 필수 요소를 하나씩 채우는 **단계 1~10 안내서**입니다. 단계마다 한 파일이고, 각 파일 맨 위에서 그 단계의 프롬프트 4종(기획 · 구현 · 검증 · 리뷰)과 더 공부할 자료로 바로 갈 수 있습니다. 코드는 **수업에서 배운 기본기만** 씁니다: StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form/TextFormField validator, Navigator.push, Hero + MediaQuery.disableAnimations. 패키지는 `provider`, `http` 두 개뿐입니다.
 

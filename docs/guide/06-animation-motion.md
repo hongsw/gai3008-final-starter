@@ -61,6 +61,14 @@ Hero(tag: 'place-icon-${place.id}', child: CircleAvatar(...))
 
 **흔한 실수**: 움직임을 여러 개 넣고 이유를 못 대기. 1개면 충분하고, 이유 한 문장과 Reduce Motion 존중이 핵심입니다. Hero `tag`가 겹치면 오류가 나니 id를 붙이세요.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [11주 강의자료 p.32](../learn/lectures/W11-chatbot-animation.pdf#page=32) — 전환 시간 150–300ms의 근거(0.1초 · 1초 한계)
+- [12주 발표 예시 p.8](../learn/lectures/W12-implicit-animation.pdf#page=8) — 움직임을 끄는 스위치: `MediaQuery.disableAnimationsOf` → `Duration.zero`, WCAG 2.3.3
+- [13주 강의자료 p.14](../learn/lectures/W13-device-debug-release.pdf#page=14) — 실기기에서 Reduce Motion(애니메이션 삭제 · 동작 줄이기) 켜고 확인하기
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step06.md](../prompts/step06.md)
 
 ---

@@ -55,6 +55,14 @@ void main() {
 
 **흔한 실수**: 화면 파일에서 `http.get`을 직접 부르기. 처음엔 편하지만 테스트가 서버 없이 안 돌고, 3층 설명도 무너집니다.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [5주 위젯 치트시트 p.2](../learn/lectures/W05-widget-cheatsheet.pdf#page=2) — 화면을 위젯 트리로 읽는 법(앱 뼈대 → 레이아웃 → 내용)
+- [5주 강의자료 p.21](../learn/lectures/W05-multiplatform-ux-mvvm.pdf#page=21) — 데이터를 다루는 코드와 화면을 그리는 코드를 나누는 이유(관심사 분리 · MVVM)
+- [7주 강의자료 p.47](../learn/lectures/W07-midterm-json-server.pdf#page=47) — 예시 프로젝트의 폴더 구조와 터미널 두 개로 실행하는 순서
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step01.md](../prompts/step01.md)
 
 ---

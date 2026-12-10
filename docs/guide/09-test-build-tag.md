@@ -48,6 +48,14 @@ git tag v2.0 && git push --tags      # 12/23 최종 — 마지막으로 빌드�
 
 **흔한 실수**: 모델을 바꾸고 `test/fakes.dart`를 안 고쳐 테스트 실패. `--tags` 푸시를 빼먹어 GitHub에 태그가 안 보임.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [14주 기말 안내 p.5](../learn/lectures/W14-final-guide.pdf#page=5) — 메뉴 "테스트 2개 (ViewModel + 위젯, 가짜 Repository)"
+- [13주 강의자료 p.21](../learn/lectures/W13-device-debug-release.pdf#page=21) — 릴리스 빌드 → 폰에 설치 → 설치 증거 남기기
+- [7주 강의자료 p.37](../learn/lectures/W07-midterm-json-server.pdf#page=37) — Git 태그로 기준점 고정하기
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step09.md](../prompts/step09.md)
 
 ---

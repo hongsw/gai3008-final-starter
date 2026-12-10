@@ -62,6 +62,14 @@ void load() {
 
 **흔한 실수**: `build()` 안에서 `future: repo.fetchAll()`을 직접 쓰기. 화면이 다시 그려질 때마다 요청이 또 나가서 로딩이 끝나지 않는 것처럼 보입니다. Future는 ViewModel에서 한 번 만들어 둡니다.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [5주 위젯 치트시트 p.19](../learn/lectures/W05-widget-cheatsheet.pdf#page=19) — FutureBuilder 로딩 · 오류 · 데이터 분기, future는 build 밖에서 한 번만 만들기
+- [5주 강의자료 p.32–33](../learn/lectures/W05-multiplatform-ux-mvvm.pdf#page=32) — TODO 2: 로딩 → 오류 → 데이터 순서로 분기 추가
+- [7주 강의자료 p.49](../learn/lectures/W07-midterm-json-server.pdf#page=49) — FutureBuilder 하나로 로딩 · 오류 · 빈 상태를 나눈 예시 코드
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step03.md](../prompts/step03.md)
 
 ---

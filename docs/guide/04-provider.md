@@ -58,6 +58,14 @@ context.read<PlaceViewModel>().save(draft, isNew: _isNew); // 한 번 부르기�
 
 > 즐겨찾기는 메모리에만 있어 앱을 끄면 사라집니다. 모델에 `favorite` 필드를 넣고 `toggleFavorite`에서 `_repo.update(...)`(PATCH)를 부르면 서버에 남습니다(자유 확장 거리).
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [14주 기말 안내 p.4](../learn/lectures/W14-final-guide.pdf#page=4) — 공통 코어 ② "Provider — ViewModel 1개를 화면 2개가 공유"
+- [13주 강의자료 p.36](../learn/lectures/W13-device-debug-release.pdf#page=36) — 14주 예고: Provider · ChangeNotifier로 상태 분리
+- [6주 강의자료 p.13](../learn/lectures/W06-design-guide-ai-code.pdf#page=13) — 복습: 데이터 코드와 화면 코드를 나누고(MVVM), 상태가 바뀌면 화면이 다시 그려진다
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step04.md](../prompts/step04.md)
 
 ---

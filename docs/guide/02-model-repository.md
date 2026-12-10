@@ -70,6 +70,14 @@ Future<List<Place>> fetchAll() async {
 
 **흔한 실수**: `fromJson`에서 `json['rating'] as int`처럼 강제 변환 → 값이 없거나 `4.5`이면 앱 전체가 빨간 화면. `is` 검사와 기본값을 쓰세요.
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [5주 강의자료 p.30–31](../learn/lectures/W05-multiplatform-ux-mvvm.pdf#page=30) — JSON을 받자마자 `Menu.fromJson`으로 객체로 바꾸고, 형식이 틀린 항목을 걸러 내는 TODO 1
+- [7주 강의자료 p.24](../learn/lectures/W07-midterm-json-server.pdf#page=24) — json-server를 켜고 curl로 GET이 되는지 먼저 확인하기
+- [7주 강의자료 p.48](../learn/lectures/W07-midterm-json-server.pdf#page=48) — 서버 연결을 `lib/api.dart` 한 파일에 모으고 화면은 함수만 부르는 구조
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step02.md](../prompts/step02.md)
 
 ---

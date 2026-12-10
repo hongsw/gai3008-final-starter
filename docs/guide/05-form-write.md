@@ -67,6 +67,14 @@ Future<Place> save(Place place, {required bool isNew}) async {
 
 **흔한 실수**: `await` 뒤에 `context`를 그대로 쓰기(화면이 이미 닫혔을 수 있음). 템플릿처럼 `await` 전에 `ScaffoldMessenger.of(context)`, `Navigator.of(context)`를 변수에 받아 두거나 `if (mounted)`를 확인하세요. 저장 중에 버튼을 막지 않으면 두 번 눌러 같은 항목이 두 개 생깁니다(`_saving`).
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [5주 위젯 치트시트 p.18](../learn/lectures/W05-widget-cheatsheet.pdf#page=18) — TextField와, 입력값 검사가 필요할 때 쓰는 Form · TextFormField의 차이
+- [14주 기말 안내 p.5](../learn/lectures/W14-final-guide.pdf#page=5) — 메뉴 "json-server 쓰기 1종 (POST/PATCH)"
+- [7주 강의자료 p.24 하단](../learn/lectures/W07-midterm-json-server.pdf#page=24) — json-server는 POST · PUT · DELETE도 받아 db.json에 실제로 저장한다
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 이 단계 프롬프트 4종(기획 · 구현 · 검증 · 리뷰) → [docs/prompts/step05.md](../prompts/step05.md)
 
 ---
