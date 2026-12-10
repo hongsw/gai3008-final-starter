@@ -30,9 +30,9 @@ GAI3008-01 응용모바일프로그래밍(2026-2학기) 수업에서 LMS로 나�
 | 14 | 12/3 | 기말 안내 — 코어 7개 · 메뉴 고르기 | [W14-final-guide.pdf](W14-final-guide.pdf) | 11 | 0.1MB | [단계 4](../../guide/04-provider.md) · [5](../../guide/05-form-write.md) · [9](../../guide/09-test-build-tag.md) · [10](../../guide/10-screens-4-5.md) |
 | 15 | 12/10 | 기말 시작 실습 (템플릿 3페이지 데모) | 자료 없음 (아래 기말 가이드 v2.3과 이 저장소로 진행) | – | – | – |
 | – | 12/10 | 기말 가이드 v2.3 | [W15-final-guide-v2.3.pdf](W15-final-guide-v2.3.pdf) | 4 | 0.5MB | [단계 7](../../guide/07-ai-collaboration.md) · [8](../../guide/08-dark-pattern.md) · [10](../../guide/10-screens-4-5.md) |
-| 16 | 12/17 | 자율학습 | 자료 없음 (수업 없음 — 포트폴리오 · 회고 온라인 마감) | – | – | – |
+| 16 | 12/17 | 마지막 강의: 앱 출시 · 홍보(ASO · 딥링크)와 모바일 앱의 세계 ([본문](W16-launch-aso-deeplink.md)). 포트폴리오 · 회고 온라인 마감은 기존 안내대로 | [W16-launch-aso-deeplink.pdf](W16-launch-aso-deeplink.pdf) | 30 | 0.7MB | [단계 8](../../guide/08-dark-pattern.md) · [10](../../guide/10-screens-4-5.md) · [제출 체크리스트](../../guide/submission-checklist.md) |
 
-합계 12개 파일, 약 35MB.
+합계 13개 파일, 약 36MB. 16주 마지막 강의는 PDF와 함께 Markdown 본문([W16-launch-aso-deeplink.md](W16-launch-aso-deeplink.md))이 있고, 숫자마다 출처를 붙였습니다.
 
 ## 주제별 찾아보기
 
@@ -60,6 +60,10 @@ GAI3008-01 응용모바일프로그래밍(2026-2학기) 수업에서 LMS로 나�
 | Git 태그로 기준점 고정 | [W07 p.37](W07-midterm-json-server.pdf#page=37) |
 | 릴리스 빌드 · 폰에 설치 | [W13 p.21](W13-device-debug-release.pdf#page=21) |
 | 에러 읽는 법 · 자주 만나는 에러 | [W13 p.16](W13-device-debug-release.pdf#page=16)–[18](W13-device-debug-release.pdf#page=18) |
+| 모바일 OS 점유율 · 스토어 생태계 · 수익 모델 · AARRR | [W16 본문 1절](W16-launch-aso-deeplink.md#1-모바일-앱의-세계), [W16 p.5](W16-launch-aso-deeplink.pdf#page=5)–[10](W16-launch-aso-deeplink.pdf#page=10) |
+| ASO: 순위 요인 · 글자 수 제한 · A/B 테스트 | [W16 본문 2절](W16-launch-aso-deeplink.md#2-aso-스토어에서-찾게-하고-고르게-하기), [W16 p.12](W16-launch-aso-deeplink.pdf#page=12)–[17](W16-launch-aso-deeplink.pdf#page=17) |
+| 출시 캠페인 · UTM · 하지 말 것 | [W16 본문 3절](W16-launch-aso-deeplink.md#3-홍보-출시-캠페인과-측정), [W16 p.18](W16-launch-aso-deeplink.pdf#page=18)–[20](W16-launch-aso-deeplink.pdf#page=20) |
+| 딥링크 · 유니버설 링크 · 앱 링크 · 지연 딥링크 | [W16 본문 4절](W16-launch-aso-deeplink.md#4-딥링크-링크-하나로-앱의-그-화면까지), [W16 p.22](W16-launch-aso-deeplink.pdf#page=22)–[27](W16-launch-aso-deeplink.pdf#page=27) |
 | 기말 코어 7개 · 메뉴(쓰기 · 테스트 · 전환) | [W14 p.4](W14-final-guide.pdf#page=4), [p.5](W14-final-guide.pdf#page=5) |
 
 ## 출처와 이용

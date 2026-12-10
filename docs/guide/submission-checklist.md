@@ -17,6 +17,14 @@
 - [ ] 6분 발표 영상 + 발표 자료, 포트폴리오(11~15주 기록과 회고)
 - [ ] 코드·`db.json`·커밋에 API 키·비밀번호·개인정보 없음
 
+## 강의자료 다시 보기 (연관 주제)
+
+- [16주 마지막 강의 본문 2절](../learn/lectures/W16-launch-aso-deeplink.md#2-aso-스토어에서-찾게-하고-고르게-하기) · [PDF p.17](../learn/lectures/W16-launch-aso-deeplink.pdf#page=17) — 가상 스토어 페이지(이름 · 부제 · 짧은 설명 · 스크린샷 3장)를 공식 글자 수 안에서 쓰는 실습
+- [16주 PDF p.28](../learn/lectures/W16-launch-aso-deeplink.pdf#page=28) — 6분 발표 영상 "알리기"(4:00–5:00)에 넣을 출시 · 홍보 계획 1장
+- [기말 가이드 v2.3 p.1](../learn/lectures/W15-final-guide-v2.3.pdf#page=1) — 제출물과 일정
+
+전체 목록: [주차별 강의자료](../learn/lectures/README.md)
+
 ---
 
 ## 제출용 README 틀 (가이드 4장 목차)

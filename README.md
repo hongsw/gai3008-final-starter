@@ -113,7 +113,7 @@ gai3008-final-starter/
 │   ├── guide/                ← 단계 1~10 진행 가이드, 막힐 때, 제출 체크리스트
 │   ├── prompts/              ← 단계별 기획 · 구현 · 검증 · 리뷰 프롬프트 40개
 │   ├── learn/                ← 주제별 학습 자료 (공식 문서 · 논문 · 영상)
-│   │   └── lectures/         ← 주차별 강의자료 PDF (1~7주 · 11~14주 + 기말 가이드 v2.3)
+│   │   └── lectures/         ← 주차별 강의자료 PDF (1~7주 · 11~14주 · 16주 마지막 강의 + 기말 가이드 v2.3)
 │   ├── goal.md · menu.md · progress.md   ← 내가 채우는 양식 3종
 │   ├── CHANGELOG.md          ← 템플릿이 바뀐 기록
 │   └── screenshots/          ← 템플릿 실행 화면 11장 + hero.png
@@ -152,7 +152,7 @@ flowchart LR
 | [docs/prompts/README.md](docs/prompts/README.md) | AI 프롬프트 쓰는 법, 기획 → 구현 → 검증 → 리뷰 순환, 단계 × 4종 표 | AI 도구를 쓰기 전에 |
 | [docs/prompts/step01.md](docs/prompts/step01.md) … [step10.md](docs/prompts/step10.md) | 복사해서 붙여 넣는 1샷 프롬프트 (단계마다 4개) | 그 단계를 AI와 할 때 |
 | [docs/learn/README.md](docs/learn/README.md) | 스스로 공부 지도: 주제 12개, 단계별 읽을거리, 논문 모음 | 왜 그렇게 하는지 더 알고 싶을 때 |
-| [docs/learn/lectures/README.md](docs/learn/lectures/README.md) | 주차별 강의자료 PDF(주차 · 주제 · 쪽수 · 관련 단계 표) | 수업 내용을 다시 볼 때, 각 단계의 "강의자료 다시 보기"에서 |
+| [docs/learn/lectures/README.md](docs/learn/lectures/README.md) | 주차별 강의자료 PDF(주차 · 주제 · 쪽수 · 관련 단계 표), 16주 마지막 강의 [출시 · ASO · 딥링크](docs/learn/lectures/W16-launch-aso-deeplink.md) | 수업 내용을 다시 볼 때, 각 단계의 "강의자료 다시 보기"에서 |
 | [docs/goal.md](docs/goal.md) · [menu.md](docs/menu.md) · [progress.md](docs/progress.md) | 기말 계획 · 고른 확장과 뺀 것 · 커밋마다 한 줄 기록 | 첫 커밋부터 매 커밋 |
 | [AGENTS.md](AGENTS.md) | 확인 3종 후 커밋, AI 기록 줄, 기록 지우는 명령 금지, 코드 규칙 | AI 코딩 도구에 맡길 때 |
 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | 템플릿이 1차~4차로 어떻게 바뀌었나 | 원본 템플릿의 변경을 따라갈 때 |

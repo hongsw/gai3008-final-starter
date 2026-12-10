@@ -76,6 +76,7 @@ routes: {
 - [기말 가이드 v2.3 p.1–2](../learn/lectures/W15-final-guide-v2.3.pdf#page=1) — 화면 5개(그중 3개 이상 동작) · 최소 기술 · 제출 일정
 - [14주 기말 안내 p.4](../learn/lectures/W14-final-guide.pdf#page=4) — 공통 코어 7개
 - [14주 기말 안내 p.6](../learn/lectures/W14-final-guide.pdf#page=6) — 메뉴 고르기: 고른 이유를 발표 근거로 쓰기
+- [16주 마지막 강의 p.14](../learn/lectures/W16-launch-aso-deeplink.pdf#page=14)–[17](../learn/lectures/W16-launch-aso-deeplink.pdf#page=17) — 가상 스토어 페이지: 글자 수 제한과 등록정보 초안 실습, [p.22](../learn/lectures/W16-launch-aso-deeplink.pdf#page=22)부터 화면 하나를 링크로 바로 여는 딥링크
 
 전체 목록: [주차별 강의자료](../learn/lectures/README.md)
 

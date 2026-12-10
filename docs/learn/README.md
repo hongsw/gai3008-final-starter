@@ -34,11 +34,11 @@ flowchart LR
 | AI 협업 코딩 | AI 페어 프로그래밍 연구 10편 — 생산성 · 검토 비용 · 보안 · 초보자 | 07 | [ai-pair-programming.md](ai-pair-programming.md) |
 | 다크패턴과 윤리 | 분류 체계 · 대규모 측정 · 모바일 · 한국 규제 | 08 | [dark-patterns-ethics.md](dark-patterns-ethics.md) |
 | UX 기초 | Nielsen 휴리스틱 · 사용성 평가 · 사용자 리뷰 · 고객 여정 | 08, 10 | [ux-heuristics.md](ux-heuristics.md) |
-| 앱 출시 | 실기기 빌드 · 스토어 심사 · 가상 스토어 페이지 | 10 | [app-release.md](app-release.md) |
+| 앱 출시 | 실기기 빌드 · 스토어 심사 · 가상 스토어 페이지 · ASO · 딥링크 | 10 | [app-release.md](app-release.md) |
 
 ## 수업 강의자료 다시 보기
 
-1~7주 · 11~14주 강의자료와 위젯 치트시트, 기말 가이드 v2.3 PDF를 [lectures/](lectures/README.md)에 모으고 주차 · 주제 · 쪽수 · 관련 단계를 표로 정리했습니다. 외부 자료를 읽기 전에 수업 슬라이드부터 다시 펴 보세요. 가이드 각 단계 아래 "강의자료 다시 보기"에서 쪽 번호를 누르면 관련 주차 PDF의 그 쪽이 열립니다.
+1~7주 · 11~14주 · 16주(마지막 강의: 출시 · ASO · 딥링크) 강의자료와 위젯 치트시트, 기말 가이드 v2.3 PDF를 [lectures/](lectures/README.md)에 모으고 주차 · 주제 · 쪽수 · 관련 단계를 표로 정리했습니다. 외부 자료를 읽기 전에 수업 슬라이드부터 다시 펴 보세요. 가이드 각 단계 아래 "강의자료 다시 보기"에서 쪽 번호를 누르면 관련 주차 PDF의 그 쪽이 열립니다.
 
 ## 단계별로 읽을 자료
 
