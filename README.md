@@ -131,14 +131,14 @@ flowchart LR
 
 ## 기말 가이드 v2.3과의 관계
 
-이 템플릿은 기말 가이드 v2.3의 필수 포함 요소(화면 5개 중 3개 이상 동작, Future · async/await, Stateless · Stateful 구분, Form 검증, FutureBuilder 4상태 등)를 **이미 돌아가는 예시**로 깔아 둔 것입니다. 요소 12개 전체와 확인 방법은 [가이드 목차의 필수 요소 표](docs/guide/README.md)에 있습니다. 그중 이 템플릿이 특히 힘주어 준비한 것은 네 가지입니다.
+이 템플릿은 기말 가이드 v2.3의 필수 포함 요소(화면 5개 중 3개 이상 동작, Future · async/await, Stateless · Stateful 구분, Form 검증, FutureBuilder 4상태 등)를 **이미 돌아가는 예시**로 깔아 둔 것입니다. 요소 12개 전체와 확인 방법은 [가이드 목차의 필수 요소 표](docs/guide/README.md)에 있습니다. 가이드 v2.3이 "중간고사와 달라지는 점"으로 꼽은 **기말 강조 요소 4가지**와, 이 템플릿에서 그 근거를 어디서 볼 수 있는지는 아래와 같습니다.
 
 | 강조 | 템플릿에서 | 가이드 · 공부 |
 |---|---|---|
-| **Provider 공유 + json-server 읽기 · 쓰기** | 상세에서 즐겨찾기 → 목록 하트가 같이 바뀜, 폼에서 POST · PATCH → `server/db.json` 변경 | [단계 4](docs/guide/04-provider.md) · [단계 5](docs/guide/05-form-write.md) · [상태 관리](docs/learn/state-management.md) |
-| **애니메이션 1개 + 동작 줄이기** | 목록 → 상세 `Hero`, ☰ → 움직임 줄이기 켜면 즉시 전환 | [단계 6](docs/guide/06-animation-motion.md) · [모션과 접근성](docs/learn/motion-accessibility.md) |
-| **AI 협업 기록** | `AGENTS.md` 규칙, 모든 커밋 마지막 줄 `AI: 도구 / 받아들임 / 고침 / 버림` | [단계 7](docs/guide/07-ai-collaboration.md) · [프롬프트](docs/prompts/README.md) · [AI 협업 코딩](docs/learn/ai-pair-programming.md) |
-| **다크패턴 1개 설계 + 정직한 비교** | ☰ → 다크패턴 예시 켜면 폼에 나쁜 예와 정직한 예가 나란히 | [단계 8](docs/guide/08-dark-pattern.md) · [다크패턴과 윤리](docs/learn/dark-patterns-ethics.md) |
+| **① 실제로 도는 앱** | 목록 · 상세 · 폼 3페이지가 json-server로 읽고(GET) 쓰며(POST · PATCH → `server/db.json` 변경), 로딩 · 오류 · 빈 · 데이터 4상태를 보여 줌. 상세에서 즐겨찾기 → 목록 하트가 같이 바뀌는 Provider 공유 | [단계 2](docs/guide/02-model-repository.md) · [단계 3](docs/guide/03-futurebuilder-states.md) · [단계 4](docs/guide/04-provider.md) · [단계 5](docs/guide/05-form-write.md) · [상태 관리](docs/learn/state-management.md) |
+| **② 애니메이션** | 목록 → 상세 `Hero` 1개와 "왜 움직이나" 주석, ☰ → 움직임 줄이기(Reduce Motion) 켜면 즉시 전환 | [단계 6](docs/guide/06-animation-motion.md) · [모션과 접근성](docs/learn/motion-accessibility.md) |
+| **③ AI 협업** | `AGENTS.md` 규칙, 모든 커밋 마지막 줄 `AI: 도구 / 받아들임 / 고침 / 버림`, 앱 안 AI 제안 카드(미리 준비한 답) | [단계 7](docs/guide/07-ai-collaboration.md) · [프롬프트](docs/prompts/README.md) · [AI 협업 코딩](docs/learn/ai-pair-programming.md) |
+| **④ 다크패턴 1개 있는 설계** | ☰ → 다크패턴 예시 켜면 폼에 "다크패턴 예시"(미리 체크된 선택)와 정직한 버전이 나란히 | [단계 8](docs/guide/08-dark-pattern.md) · [다크패턴과 윤리](docs/learn/dark-patterns-ethics.md) |
 
 최종 제출(12/23, 태그 `v2.0`)에서는 이 README를 [제출용 README 틀](docs/guide/submission-checklist.md)의 7개 목차로 **내 앱 보고서**로 바꿔 씁니다.
 
