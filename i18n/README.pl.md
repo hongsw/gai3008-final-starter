@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · **Polski** · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Skopiuj repozytorium przyciskiem **Use this template**, a potem krok po kroku zamieniaj przykładową aplikację „Miejsca do odwiedzenia” („가 볼 곳”) na własną i uzupełniaj wymagane elementy projektu końcowego GAI3008. Trzy ekrany — lista · szczegóły · formularz — odczytują i zapisują dane przez json-server.
+Skopiuj repozytorium przyciskiem **Use this template**, a potem krok po kroku zamieniaj przykładową aplikację „Gachigaja” (같이가자, czyli „Chodźmy razem”) na własną i uzupełniaj wymagane elementy projektu końcowego GAI3008. Trzy ekrany — lista · szczegóły · formularz — odczytują i zapisują dane przez json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Skopiuj repozytorium przyciskiem **Use this template**, a potem krok po kroku za
 
 </div>
 
-„Miejsca do odwiedzenia” to przykładowa aplikacja, w której zbiera się miejsca, do których chce się pojechać. We własnym repozytorium utworzonym z szablonu stopniowo przerabiasz ją na swoją aplikację z kolokwium śródsemestralnego i po kolei dodajesz wymagane elementy projektu końcowego. Ten README opisuje budowę repozytorium i to, gdzie leżą dokumenty, a instrukcja krok po kroku znajduje się w [docs/guide/](../docs/guide/README.md) (po koreańsku).
+„Gachigaja” to przykładowa aplikacja, w której zbiera się miejsca, do których chce się pojechać razem. We własnym repozytorium utworzonym z szablonu stopniowo przerabiasz ją na swoją aplikację z kolokwium śródsemestralnego i po kolei dodajesz wymagane elementy projektu końcowego. Ten README opisuje budowę repozytorium i to, gdzie leżą dokumenty, a instrukcja krok po kroku znajduje się w [docs/guide/](../docs/guide/README.md) (po koreańsku).
 
 Spis treści: [Funkcje](#funkcje) · [Galeria ekranów](#galeria-ekranów) · [Start w 5 minut](#start-w-5-minut) · [Mapa dokumentacji](#mapa-dokumentacji) · [Stos technologiczny](#stos-technologiczny-i-podstawowe-zasady) · [Przewodnik v2.3](#związek-z-przewodnikiem-do-projektu-końcowego-v23) · [Dane osobowe](#uwaga-na-dane-osobowe)
 

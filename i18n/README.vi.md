@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Sao chép bằng **Use this template**, rồi thay dần ứng dụng mẫu "Những nơi muốn đến" ("가 볼 곳") bằng ứng dụng của bạn để hoàn thành các yêu cầu bắt buộc của đồ án cuối kỳ GAI3008. Ba màn hình danh sách · chi tiết · biểu mẫu đọc và ghi dữ liệu qua json-server.
+Sao chép bằng **Use this template**, rồi thay dần ứng dụng mẫu "Gachigaja" (같이가자, nghĩa là "Cùng đi nào") bằng ứng dụng của bạn để hoàn thành các yêu cầu bắt buộc của đồ án cuối kỳ GAI3008. Ba màn hình danh sách · chi tiết · biểu mẫu đọc và ghi dữ liệu qua json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Sao chép bằng **Use this template**, rồi thay dần ứng dụng mẫu "Nh�
 
 </div>
 
-"Những nơi muốn đến" là ứng dụng mẫu để lưu lại những địa điểm bạn muốn ghé thăm. Trong repository tạo từ template, bạn thay dần ứng dụng này bằng ứng dụng giữa kỳ của mình và lần lượt hoàn thành từng yêu cầu bắt buộc của đồ án cuối kỳ. README này tóm tắt cấu trúc repository và vị trí các tài liệu; cách làm từng bước nằm trong [docs/guide/](../docs/guide/README.md) (bằng tiếng Hàn).
+"Gachigaja" là ứng dụng mẫu để lưu lại những địa điểm bạn muốn cùng nhau ghé thăm. Trong repository tạo từ template, bạn thay dần ứng dụng này bằng ứng dụng giữa kỳ của mình và lần lượt hoàn thành từng yêu cầu bắt buộc của đồ án cuối kỳ. README này tóm tắt cấu trúc repository và vị trí các tài liệu; cách làm từng bước nằm trong [docs/guide/](../docs/guide/README.md) (bằng tiếng Hàn).
 
 Mục lục: [Tính năng](#tính-năng) · [Thư viện màn hình](#thư-viện-màn-hình) · [Bắt đầu trong 5 phút](#bắt-đầu-trong-5-phút) · [Bản đồ tài liệu](#bản-đồ-tài-liệu) · [Công nghệ](#công-nghệ-và-nguyên-tắc-nền-tảng) · [Hướng dẫn cuối kỳ v2.3](#mối-liên-hệ-với-hướng-dẫn-đồ-án-cuối-kỳ-v23) · [Thông tin cá nhân](#lưu-ý-về-thông-tin-cá-nhân)
 

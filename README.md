@@ -4,7 +4,7 @@
 
 **한국어** · [English](i18n/README.en.md) · [日本語](i18n/README.ja.md) · [简体中文](i18n/README.zh-CN.md) · [繁體中文](i18n/README.zh-TW.md) · [Español](i18n/README.es.md) · [Français](i18n/README.fr.md) · [Deutsch](i18n/README.de.md) · [Português (BR)](i18n/README.pt-BR.md) · [Русский](i18n/README.ru.md) · [Italiano](i18n/README.it.md) · [Tiếng Việt](i18n/README.vi.md) · [Bahasa Indonesia](i18n/README.id.md) · [ไทย](i18n/README.th.md) · [Türkçe](i18n/README.tr.md) · [العربية](i18n/README.ar.md) · [हिन्दी](i18n/README.hi.md) · [Polski](i18n/README.pl.md) · [Nederlands](i18n/README.nl.md) · [Українська](i18n/README.uk.md) · [Bahasa Melayu](i18n/README.ms.md)
 
-**Use this template**으로 복사한 뒤, 예시 앱 "가 볼 곳"을 내 앱으로 바꿔 가며 GAI3008 기말 필수 요소를 채웁니다. 목록 · 상세 · 폼 3화면이 json-server에서 데이터를 읽고 씁니다.
+**Use this template**으로 복사한 뒤, 예시 앱 "같이가자"(Gachigaja, Let's go together)를 내 앱으로 바꿔 가며 GAI3008 기말 필수 요소를 채웁니다. 목록 · 상세 · 폼 3화면이 json-server에서 데이터를 읽고 씁니다.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@
 
 </div>
 
-"가 볼 곳"은 가 보고 싶은 장소를 모아 두는 예시 앱입니다. 템플릿으로 만든 내 저장소에서 이 앱을 내 중간고사 앱으로 바꿔 가며 기말 필수 요소를 하나씩 채웁니다. 이 README에는 저장소 구성과 문서 위치를 모았고, 단계별 진행 방법은 [docs/guide/](docs/guide/README.md)에 있습니다.
+"같이가자"는 친구와 같이 가 보고 싶은 장소를 모아 두는 예시 앱입니다. 템플릿으로 만든 내 저장소에서 이 앱을 내 중간고사 앱으로 바꿔 가며 기말 필수 요소를 하나씩 채웁니다. 이 README에는 저장소 구성과 문서 위치를 모았고, 단계별 진행 방법은 [docs/guide/](docs/guide/README.md)에 있습니다.
 
 목차: [기능](#기능) · [화면 갤러리](#화면-갤러리) · [5분 시작](#5분-시작) · [문서 지도](#문서-지도) · [기술 스택](#기술-스택과-기본기-원칙) · [기말 가이드 v2.3](#기말-가이드-v23과의-관계) · [개인정보](#개인정보-주의)
 

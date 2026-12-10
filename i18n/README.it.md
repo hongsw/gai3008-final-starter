@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · **Italiano** · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Copia il repository con **Use this template**, poi trasforma passo dopo passo l'app di esempio "Posti da visitare" ("가 볼 곳") nella tua app, completando gli elementi obbligatori del progetto finale di GAI3008. Le tre schermate (elenco · dettaglio · modulo) leggono e scrivono dati su json-server.
+Copia il repository con **Use this template**, poi trasforma passo dopo passo l'app di esempio "Gachigaja" (같이가자, che significa "Andiamo insieme") nella tua app, completando gli elementi obbligatori del progetto finale di GAI3008. Le tre schermate (elenco · dettaglio · modulo) leggono e scrivono dati su json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Copia il repository con **Use this template**, poi trasforma passo dopo passo l'
 
 </div>
 
-"Posti da visitare" è un'app di esempio per raccogliere i luoghi che vorresti visitare. Nel repository che crei dal template sostituisci gradualmente quest'app con quella che hai realizzato per l'esame di metà semestre, completando uno alla volta gli elementi obbligatori del progetto finale. Questo README riassume com'è organizzato il repository e dove si trovano i documenti; la procedura passo per passo è in [docs/guide/](../docs/guide/README.md) (in coreano).
+"Gachigaja" è un'app di esempio per raccogliere i luoghi che vorresti visitare in compagnia. Nel repository che crei dal template sostituisci gradualmente quest'app con quella che hai realizzato per l'esame di metà semestre, completando uno alla volta gli elementi obbligatori del progetto finale. Questo README riassume com'è organizzato il repository e dove si trovano i documenti; la procedura passo per passo è in [docs/guide/](../docs/guide/README.md) (in coreano).
 
 Indice: [Funzionalità](#funzionalità) · [Galleria delle schermate](#galleria-delle-schermate) · [Avvio in 5 minuti](#avvio-in-5-minuti) · [Mappa della documentazione](#mappa-della-documentazione) · [Stack tecnologico](#stack-tecnologico-e-fondamenti) · [Guida al progetto finale v2.3](#rapporto-con-la-guida-al-progetto-finale-v23) · [Dati personali](#attenzione-ai-dati-personali)
 

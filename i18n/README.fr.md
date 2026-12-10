@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Copiez-le avec **Use this template**, puis remplacez peu à peu l'app d'exemple « Lieux à visiter » (« 가 볼 곳 ») par votre propre app tout en remplissant les éléments obligatoires du projet final GAI3008. Les trois écrans (liste · détail · formulaire) lisent et écrivent leurs données dans json-server.
+Copiez-le avec **Use this template**, puis remplacez peu à peu l'app d'exemple « Gachigaja » (같이가자, qui signifie « Allons-y ensemble ») par votre propre app tout en remplissant les éléments obligatoires du projet final GAI3008. Les trois écrans (liste · détail · formulaire) lisent et écrivent leurs données dans json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Copiez-le avec **Use this template**, puis remplacez peu à peu l'app d'exemple 
 
 </div>
 
-« Lieux à visiter » est une app d'exemple qui rassemble les endroits où l'on aimerait aller. Dans le dépôt que vous créez à partir du modèle, vous transformez cette app en votre app du partiel et remplissez un à un les éléments obligatoires du projet final. Ce README présente l'organisation du dépôt et l'emplacement des documents ; la marche à suivre étape par étape se trouve dans [docs/guide/](../docs/guide/README.md) (documentation en coréen).
+« Gachigaja » est une app d'exemple qui rassemble les endroits où l'on aimerait aller ensemble. Dans le dépôt que vous créez à partir du modèle, vous transformez cette app en votre app du partiel et remplissez un à un les éléments obligatoires du projet final. Ce README présente l'organisation du dépôt et l'emplacement des documents ; la marche à suivre étape par étape se trouve dans [docs/guide/](../docs/guide/README.md) (documentation en coréen).
 
 Sommaire : [Fonctionnalités](#fonctionnalités) · [Galerie d'écrans](#galerie-décrans) · [Démarrage en 5 minutes](#démarrage-en-5-minutes) · [Carte de la documentation](#carte-de-la-documentation) · [Stack technique](#stack-technique-et-fondamentaux) · [Guide du projet final v2.3](#lien-avec-le-guide-du-projet-final-v23) · [Données personnelles](#protection-des-données-personnelles)
 

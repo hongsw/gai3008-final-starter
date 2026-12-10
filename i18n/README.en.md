@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · **English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Copy it with **Use this template**, then turn the example app "Places to Go" ("가 볼 곳") into your own app while you fill in the required elements for the GAI3008 final. The three screens (list · detail · form) read and write data through json-server.
+Copy it with **Use this template**, then turn the example app "Gachigaja" (같이가자, meaning "Let's go together") into your own app while you fill in the required elements for the GAI3008 final. The three screens (list · detail · form) read and write data through json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Copy it with **Use this template**, then turn the example app "Places to Go" ("�
 
 </div>
 
-"Places to Go" is an example app for collecting places you'd like to visit. In the repository you create from the template, you gradually replace this app with your midterm app and fill in the required elements for the final one by one. This README describes how the repository is organized and where the docs live; the step-by-step walkthrough is in [docs/guide/](../docs/guide/README.md) (docs in Korean).
+"Gachigaja" is an example app for collecting places you'd like to visit together. In the repository you create from the template, you gradually replace this app with your midterm app and fill in the required elements for the final one by one. This README describes how the repository is organized and where the docs live; the step-by-step walkthrough is in [docs/guide/](../docs/guide/README.md) (docs in Korean).
 
 Contents: [Features](#features) · [Screen Gallery](#screen-gallery) · [5-Minute Start](#5-minute-start) · [Documentation Map](#documentation-map) · [Tech Stack](#tech-stack-and-fundamentals) · [Final Guide v2.3](#relation-to-the-final-project-guide-v23) · [Privacy](#mind-your-personal-data)
 

@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · **Türkçe** · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-**Use this template** ile kopyalayın, ardından örnek uygulama "Gidilecek Yerler"i ("가 볼 곳") adım adım kendi uygulamanıza dönüştürerek GAI3008 finali için gereken öğeleri tamamlayın. Liste · detay · form olmak üzere üç ekran, verileri json-server üzerinden okur ve yazar.
+**Use this template** ile kopyalayın, ardından örnek uygulama "Gachigaja"yı (같이가자, anlamı: "Hadi birlikte gidelim") adım adım kendi uygulamanıza dönüştürerek GAI3008 finali için gereken öğeleri tamamlayın. Liste · detay · form olmak üzere üç ekran, verileri json-server üzerinden okur ve yazar.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@
 
 </div>
 
-"Gidilecek Yerler", gitmek istediğiniz yerleri bir arada tuttuğunuz örnek bir uygulamadır. Şablondan oluşturduğunuz kendi deponuzda bu uygulamayı adım adım ara sınav uygulamanıza dönüştürür, final için gereken öğeleri tek tek eklersiniz. Bu README depo yapısını ve dokümanların yerini özetler; adım adım nasıl ilerleyeceğiniz ise [docs/guide/](../docs/guide/README.md) (dokümanlar Korece) içinde anlatılır.
+"Gachigaja", birlikte gitmek istediğiniz yerleri bir arada tuttuğunuz örnek bir uygulamadır. Şablondan oluşturduğunuz kendi deponuzda bu uygulamayı adım adım ara sınav uygulamanıza dönüştürür, final için gereken öğeleri tek tek eklersiniz. Bu README depo yapısını ve dokümanların yerini özetler; adım adım nasıl ilerleyeceğiniz ise [docs/guide/](../docs/guide/README.md) (dokümanlar Korece) içinde anlatılır.
 
 İçindekiler: [Özellikler](#özellikler) · [Ekran galerisi](#ekran-galerisi) · [5 dakikada başlangıç](#5-dakikada-başlangıç) · [Doküman haritası](#doküman-haritası) · [Teknoloji yığını](#teknoloji-yığını-ve-temel-ilkeler) · [Final kılavuzu v2.3](#final-proje-kılavuzu-v23-ile-ilişkisi) · [Kişisel veriler](#kişisel-verilere-dikkat)
 

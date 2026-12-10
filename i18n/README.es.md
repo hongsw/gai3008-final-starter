@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Cópiala con **Use this template** y ve sustituyendo la app de ejemplo "Lugares por visitar" ("가 볼 곳") por tu propia app mientras completas los elementos obligatorios del proyecto final de GAI3008. Las tres pantallas (lista · detalle · formulario) leen y escriben datos en json-server.
+Cópiala con **Use this template** y ve sustituyendo la app de ejemplo "Gachigaja" (같이가자, que significa "Vamos juntos") por tu propia app mientras completas los elementos obligatorios del proyecto final de GAI3008. Las tres pantallas (lista · detalle · formulario) leen y escriben datos en json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Cópiala con **Use this template** y ve sustituyendo la app de ejemplo "Lugares 
 
 </div>
 
-"Lugares por visitar" es una app de ejemplo para guardar los sitios que te gustaría visitar. En el repositorio que creas a partir de la plantilla, vas convirtiendo esta app en tu app del examen parcial y completas uno a uno los elementos obligatorios del proyecto final. Este README reúne la estructura del repositorio y dónde está cada documento; el paso a paso está en [docs/guide/](../docs/guide/README.md) (documentación en coreano).
+"Gachigaja" es una app de ejemplo para guardar los sitios que te gustaría visitar con alguien. En el repositorio que creas a partir de la plantilla, vas convirtiendo esta app en tu app del examen parcial y completas uno a uno los elementos obligatorios del proyecto final. Este README reúne la estructura del repositorio y dónde está cada documento; el paso a paso está en [docs/guide/](../docs/guide/README.md) (documentación en coreano).
 
 Índice: [Funciones](#funciones) · [Galería de pantallas](#galería-de-pantallas) · [Inicio en 5 minutos](#inicio-en-5-minutos) · [Mapa de la documentación](#mapa-de-la-documentación) · [Stack técnico](#stack-técnico-y-fundamentos) · [Guía del proyecto final v2.3](#relación-con-la-guía-del-proyecto-final-v23) · [Privacidad](#aviso-de-privacidad)
 

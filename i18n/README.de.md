@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Kopiere das Template mit **Use this template**, ersetze die Beispiel-App „Orte zum Besuchen“ („가 볼 곳“) Schritt für Schritt durch deine eigene App und erfülle dabei die Pflichtelemente des GAI3008-Abschlussprojekts. Die drei Screens (Liste · Detail · Formular) lesen und schreiben ihre Daten über json-server.
+Kopiere das Template mit **Use this template**, ersetze die Beispiel-App „Gachigaja“ (같이가자, Bedeutung: „Lass uns zusammen hingehen“) Schritt für Schritt durch deine eigene App und erfülle dabei die Pflichtelemente des GAI3008-Abschlussprojekts. Die drei Screens (Liste · Detail · Formular) lesen und schreiben ihre Daten über json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Kopiere das Template mit **Use this template**, ersetze die Beispiel-App „Orte
 
 </div>
 
-„Orte zum Besuchen“ ist eine Beispiel-App, in der man Orte sammelt, die man gern besuchen möchte. In deinem eigenen Repository, das du aus dem Template erzeugst, baust du diese App nach und nach zu deiner App aus der Zwischenprüfung um und erfüllst dabei die Pflichtelemente des Abschlussprojekts eins nach dem anderen. Dieses README zeigt, wie das Repository aufgebaut ist und wo welche Dokumente liegen; die Schritt-für-Schritt-Anleitung findest du unter [docs/guide/](../docs/guide/README.md) (Dokumentation auf Koreanisch).
+„Gachigaja“ ist eine Beispiel-App, in der man Orte sammelt, die man gern gemeinsam besuchen möchte. In deinem eigenen Repository, das du aus dem Template erzeugst, baust du diese App nach und nach zu deiner App aus der Zwischenprüfung um und erfüllst dabei die Pflichtelemente des Abschlussprojekts eins nach dem anderen. Dieses README zeigt, wie das Repository aufgebaut ist und wo welche Dokumente liegen; die Schritt-für-Schritt-Anleitung findest du unter [docs/guide/](../docs/guide/README.md) (Dokumentation auf Koreanisch).
 
 Inhalt: [Funktionen](#funktionen) · [Bildschirmgalerie](#bildschirmgalerie) · [Start in 5 Minuten](#start-in-5-minuten) · [Dokumentationsübersicht](#dokumentationsübersicht) · [Tech-Stack](#tech-stack-und-grundprinzipien) · [Leitfaden v2.3](#bezug-zum-leitfaden-für-das-abschlussprojekt-v23) · [Datenschutz](#hinweis-zum-datenschutz)
 

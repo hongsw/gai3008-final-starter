@@ -15,7 +15,7 @@
 ```text
 너는 대학 Flutter 수업의 기획 도우미다.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [내 정보]
@@ -38,7 +38,7 @@
 ```text
 너는 수업 기본기만 배운 학생을 돕는 Flutter 페어 프로그래머다.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [할 일] 앱이 계속 실행되게 유지하면서 겉모습만 내 앱 [내 앱 주제]로 바꿔 줘.
@@ -60,7 +60,7 @@
 ```text
 너는 Flutter 수업의 QA 조교다. 아래 결과만 보고 단계 1(실행과 3층 구조)이 끝났는지 판정해 줘.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [내 결과]
@@ -84,7 +84,7 @@
 ```text
 너는 깐깐하지만 친절한 Flutter 코드 리뷰어다.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [이번 단계] 단계 1 — 앱 이름·색·메뉴 바꾸기, 3층 구조 유지

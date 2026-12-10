@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · **Bahasa Melayu**
 
-Salin dengan **Use this template**, kemudian tukar aplikasi contoh "Tempat untuk Dilawati" ("가 볼 곳") sedikit demi sedikit kepada aplikasi anda sambil melengkapkan elemen wajib projek akhir GAI3008. Tiga skrin (senarai · butiran · borang) membaca dan menulis data melalui json-server.
+Salin dengan **Use this template**, kemudian tukar aplikasi contoh "Gachigaja" (같이가자, maksudnya "Jom pergi bersama") sedikit demi sedikit kepada aplikasi anda sambil melengkapkan elemen wajib projek akhir GAI3008. Tiga skrin (senarai · butiran · borang) membaca dan menulis data melalui json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Salin dengan **Use this template**, kemudian tukar aplikasi contoh "Tempat untuk
 
 </div>
 
-"Tempat untuk Dilawati" ialah aplikasi contoh untuk mengumpulkan tempat-tempat yang ingin anda lawati. Dalam repositori yang anda cipta daripada templat, tukar aplikasi ini sedikit demi sedikit kepada aplikasi pertengahan semester anda dan lengkapkan elemen wajib projek akhir satu demi satu. README ini merumuskan susunan repositori dan lokasi dokumen; panduan langkah demi langkah terdapat dalam [docs/guide/](../docs/guide/README.md) (dalam bahasa Korea).
+"Gachigaja" ialah aplikasi contoh untuk mengumpulkan tempat-tempat yang ingin anda lawati bersama. Dalam repositori yang anda cipta daripada templat, tukar aplikasi ini sedikit demi sedikit kepada aplikasi pertengahan semester anda dan lengkapkan elemen wajib projek akhir satu demi satu. README ini merumuskan susunan repositori dan lokasi dokumen; panduan langkah demi langkah terdapat dalam [docs/guide/](../docs/guide/README.md) (dalam bahasa Korea).
 
 Kandungan: [Ciri-ciri](#ciri-ciri) · [Galeri skrin](#galeri-skrin) · [Mula dalam 5 minit](#mula-dalam-5-minit) · [Peta dokumentasi](#peta-dokumentasi) · [Teknologi](#teknologi-yang-digunakan-dan-prinsip-asas) · [Panduan akhir v2.3](#hubungan-dengan-panduan-projek-akhir-v23) · [Data peribadi](#lindungi-data-peribadi)
 

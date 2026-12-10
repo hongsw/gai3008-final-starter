@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · **Bahasa Indonesia** · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Salin dengan **Use this template**, lalu ubah aplikasi contoh "Tempat untuk Dikunjungi" ("가 볼 곳") sedikit demi sedikit menjadi aplikasi Anda sambil memenuhi elemen wajib proyek akhir GAI3008. Tiga layar (daftar · detail · formulir) membaca dan menulis data ke json-server.
+Salin dengan **Use this template**, lalu ubah aplikasi contoh "Gachigaja" (같이가자, artinya "Ayo pergi bersama") sedikit demi sedikit menjadi aplikasi Anda sambil memenuhi elemen wajib proyek akhir GAI3008. Tiga layar (daftar · detail · formulir) membaca dan menulis data ke json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Salin dengan **Use this template**, lalu ubah aplikasi contoh "Tempat untuk Diku
 
 </div>
 
-"Tempat untuk Dikunjungi" adalah aplikasi contoh untuk mengumpulkan tempat-tempat yang ingin Anda kunjungi. Di repositori yang Anda buat dari template, ganti aplikasi ini sedikit demi sedikit dengan aplikasi UTS Anda dan penuhi elemen wajib proyek akhir satu per satu. README ini merangkum susunan repositori dan letak dokumen; cara mengerjakannya langkah demi langkah ada di [docs/guide/](../docs/guide/README.md) (dalam bahasa Korea).
+"Gachigaja" adalah aplikasi contoh untuk mengumpulkan tempat-tempat yang ingin Anda kunjungi bersama. Di repositori yang Anda buat dari template, ganti aplikasi ini sedikit demi sedikit dengan aplikasi UTS Anda dan penuhi elemen wajib proyek akhir satu per satu. README ini merangkum susunan repositori dan letak dokumen; cara mengerjakannya langkah demi langkah ada di [docs/guide/](../docs/guide/README.md) (dalam bahasa Korea).
 
 Daftar isi: [Fitur](#fitur) · [Galeri layar](#galeri-layar) · [Mulai dalam 5 menit](#mulai-dalam-5-menit) · [Peta dokumentasi](#peta-dokumentasi) · [Stack teknologi](#stack-teknologi-dan-prinsip-dasar) · [Panduan akhir v2.3](#kaitan-dengan-panduan-proyek-akhir-v23) · [Data pribadi](#jaga-data-pribadi)
 

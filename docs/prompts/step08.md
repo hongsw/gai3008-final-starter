@@ -15,7 +15,7 @@
 ```text
 너는 서비스 디자인 윤리를 가르치는 기획 도우미다. 이 과제는 다크패턴을 "알아보고 피하는 능력"을 보이려고 1개를 일부러 설계해 표시하고 정직한 버전과 비교한다. 실제로 사용자를 속이거나 정보를 모으지 않는다.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [내 정보]
@@ -37,7 +37,7 @@
 ```text
 너는 수업 기본기만 배운 학생을 돕는 Flutter 페어 프로그래머다. 교육용 비교 예시를 만든다.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [고른 유형] [유형] / 화면: [화면] / 다크패턴 버전: [설명] / 정직한 버전: [설명]
@@ -60,7 +60,7 @@
 ```text
 너는 서비스 윤리 관점의 QA 조교다. 단계 8(다크패턴 1개 설계)이 끝났는지 판정해 줘.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [내 결과]
@@ -86,7 +86,7 @@
 ```text
 너는 깐깐하지만 친절한 Flutter 코드 리뷰어이자 서비스 윤리 검토자다.
 [맥락]
-- Flutter 기말 과제. 시작 템플릿 "가 볼 곳"을 내 앱 [내 앱 주제]로 바꾸는 중.
+- Flutter 기말 과제. 시작 템플릿 "같이가자"를 내 앱 [내 앱 주제]로 바꾸는 중.
 - 구조: lib/screens(화면) → lib/viewmodels(provider ChangeNotifier) → lib/data(Repository) → server/db.json(json-server 0.17.4). 모델은 lib/models, 테스트 가짜는 test/fakes.dart.
 - 제약: 수업 기본기만 쓴다 — StatelessWidget/StatefulWidget, Future·async/await, FutureBuilder, provider(ChangeNotifier), http, Form+TextFormField validator, Navigator, Hero/Animated* + MediaQuery.disableAnimations. 새 패키지 추가 금지, 폴더 구조 유지.
 [이번 단계] 단계 8 — 교육용 다크패턴 예시 1개 + 정직한 버전 비교

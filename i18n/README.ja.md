@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · **日本語** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-**Use this template** でコピーしたあと、サンプルアプリ「行ってみたい場所」(「가 볼 곳」)を自分のアプリに置き換えながら、GAI3008 期末の必須要素を満たしていきます。一覧 · 詳細 · フォームの 3 画面が json-server とデータを読み書きします。
+**Use this template** でコピーしたあと、サンプルアプリ「Gachigaja」(같이가자、意味は「一緒に行こう」)を自分のアプリに置き換えながら、GAI3008 期末の必須要素を満たしていきます。一覧 · 詳細 · フォームの 3 画面が json-server とデータを読み書きします。
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@
 
 </div>
 
-「行ってみたい場所」は、行ってみたい場所を集めておくサンプルアプリです。テンプレートから作った自分のリポジトリで、このアプリを自分の中間試験アプリに置き換えながら、期末の必須要素を一つずつ満たしていきます。この README にはリポジトリの構成とドキュメントの場所をまとめました。ステップごとの進め方は [docs/guide/](../docs/guide/README.md)(ドキュメントは韓国語)にあります。
+「Gachigaja」は、一緒に行ってみたい場所を集めておくサンプルアプリです。テンプレートから作った自分のリポジトリで、このアプリを自分の中間試験アプリに置き換えながら、期末の必須要素を一つずつ満たしていきます。この README にはリポジトリの構成とドキュメントの場所をまとめました。ステップごとの進め方は [docs/guide/](../docs/guide/README.md)(ドキュメントは韓国語)にあります。
 
 目次: [機能](#機能) · [画面ギャラリー](#画面ギャラリー) · [5分で始める](#5分で始める) · [ドキュメントマップ](#ドキュメントマップ) · [技術スタック](#技術スタックと基本原則) · [期末ガイド v2.3](#期末ガイド-v23-との関係) · [個人情報](#個人情報の取り扱い注意)
 

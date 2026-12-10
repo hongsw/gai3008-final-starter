@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · **Nederlands** · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-Kopieer de repository met **Use this template**, vervang daarna stap voor stap de voorbeeldapp "Plekken om te bezoeken" ("가 볼 곳") door je eigen app en vul zo de verplichte onderdelen van het GAI3008-eindproject in. De drie schermen (lijst · detail · formulier) lezen en schrijven data via json-server.
+Kopieer de repository met **Use this template**, vervang daarna stap voor stap de voorbeeldapp "Gachigaja" (같이가자, betekent "Laten we samen gaan") door je eigen app en vul zo de verplichte onderdelen van het GAI3008-eindproject in. De drie schermen (lijst · detail · formulier) lezen en schrijven data via json-server.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@ Kopieer de repository met **Use this template**, vervang daarna stap voor stap d
 
 </div>
 
-"Plekken om te bezoeken" is een voorbeeldapp waarin je plekken verzamelt waar je graag eens naartoe wilt. In je eigen repository, gemaakt vanuit de template, bouw je deze app stap voor stap om tot je midterm-app en vul je de verplichte onderdelen van het eindproject één voor één in. Deze README beschrijft hoe de repository in elkaar zit en waar de documenten staan; de stapsgewijze werkwijze vind je in [docs/guide/](../docs/guide/README.md) (in het Koreaans).
+"Gachigaja" is een voorbeeldapp waarin je plekken verzamelt waar je graag eens samen naartoe wilt. In je eigen repository, gemaakt vanuit de template, bouw je deze app stap voor stap om tot je midterm-app en vul je de verplichte onderdelen van het eindproject één voor één in. Deze README beschrijft hoe de repository in elkaar zit en waar de documenten staan; de stapsgewijze werkwijze vind je in [docs/guide/](../docs/guide/README.md) (in het Koreaans).
 
 Inhoud: [Functies](#functies) · [Schermgalerij](#schermgalerij) · [Starten in 5 minuten](#starten-in-5-minuten) · [Documentatiekaart](#documentatiekaart) · [Techstack](#techstack-en-basisprincipes) · [Eindprojectgids v2.3](#relatie-met-de-eindprojectgids-v23) · [Privacy](#let-op-persoonsgegevens)
 

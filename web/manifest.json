@@ -1,6 +1,6 @@
 {
-    "name": "final_starter",
-    "short_name": "final_starter",
+    "name": "같이가자 Gachigaja",
+    "short_name": "같이가자",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

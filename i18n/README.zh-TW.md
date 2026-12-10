@@ -4,7 +4,7 @@
 
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [Bahasa Melayu](README.ms.md)
 
-用 **Use this template** 複製之後,把範例 App「想去的地方」(「가 볼 곳」)逐步換成你自己的 App,同時完成 GAI3008 期末的必備要素。清單 · 詳細 · 表單三個畫面透過 json-server 讀寫資料。
+用 **Use this template** 複製之後,把範例 App「Gachigaja」(같이가자,意思是「一起去吧」)逐步換成你自己的 App,同時完成 GAI3008 期末的必備要素。清單 · 詳細 · 表單三個畫面透過 json-server 讀寫資料。
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
@@ -18,7 +18,7 @@
 
 </div>
 
-「想去的地方」是一個收集你想去的地點的範例 App。在用範本建立的自己的儲存庫裡,把這個 App 逐步換成你的期中 App,並一項項完成期末的必備要素。這份 README 整理了儲存庫結構和文件位置,分步驟的做法請見 [docs/guide/](../docs/guide/README.md)(文件為韓文)。
+「Gachigaja」是一個收集你想一起去的地點的範例 App。在用範本建立的自己的儲存庫裡,把這個 App 逐步換成你的期中 App,並一項項完成期末的必備要素。這份 README 整理了儲存庫結構和文件位置,分步驟的做法請見 [docs/guide/](../docs/guide/README.md)(文件為韓文)。
 
 目錄:[功能](#功能) · [畫面一覽](#畫面一覽) · [5 分鐘上手](#5-分鐘上手) · [文件地圖](#文件地圖) · [技術堆疊](#技術堆疊與基礎原則) · [期末指南 v2.3](#與期末指南-v23-的關係) · [個人資料](#個人資料注意事項)
 

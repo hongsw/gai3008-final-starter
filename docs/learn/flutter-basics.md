@@ -1,6 +1,6 @@
 # Flutter 기초 — 위젯 · 레이아웃 · Stateless/Stateful · Navigator
 
-**이 주제가 템플릿 어디에 쓰이나.** "가 볼 곳"의 세 화면(목록 · 상세 · 폼)은 모두 위젯 트리입니다. 앱의 시작점은 `lib/main.dart`, 화면은 `lib/screens/place_list_screen.dart` · `place_detail_screen.dart` · `place_form_screen.dart`, 화면 4 · 5 자리표시는 `lib/screens/todo_screen.dart`(StatelessWidget 예시)에 있습니다. 화면 이동은 `Navigator.push`로 하고, 전환 라우트는 `lib/widgets/motion.dart`가 만듭니다. [단계 1. 실행과 3층 구조](../guide/01-run-structure.md)에서 처음 만나고, [단계 10. 화면 4 · 5 확장](../guide/10-screens-4-5.md)에서 새 화면을 직접 만들 때 다시 씁니다.
+**이 주제가 템플릿 어디에 쓰이나.** "같이가자"의 세 화면(목록 · 상세 · 폼)은 모두 위젯 트리입니다. 앱의 시작점은 `lib/main.dart`, 화면은 `lib/screens/place_list_screen.dart` · `place_detail_screen.dart` · `place_form_screen.dart`, 화면 4 · 5 자리표시는 `lib/screens/todo_screen.dart`(StatelessWidget 예시)에 있습니다. 화면 이동은 `Navigator.push`로 하고, 전환 라우트는 `lib/widgets/motion.dart`가 만듭니다. [단계 1. 실행과 3층 구조](../guide/01-run-structure.md)에서 처음 만나고, [단계 10. 화면 4 · 5 확장](../guide/10-screens-4-5.md)에서 새 화면을 직접 만들 때 다시 씁니다.
 
 | 자료 | 출처(기관·저자·연도) | 왜 읽나(한 줄) | 난이도 | 가이드 단계 |
 |---|---|---|---|---|

@@ -2,6 +2,12 @@
 
 > [가이드 목차](guide/README.md) | [저장소 README](../README.md)
 
+**5차 정리 (예시 앱 이름)**
+
+- 예시 앱 이름을 **같이가자**(영문 Gachigaja, Let's go together)로 바꿈: 앱바 · MaterialApp 제목, 웹 title · manifest, Android · iOS · macOS 표시 이름(패키지명 · 번들 ID는 그대로)
+- 데모 사이트 앱바 제목을 "같이가자 · 데모"로 줄임(좁은 화면에서 잘리지 않게)
+- README · 가이드 · 프롬프트 · 학습 자료 · 번역판 20개의 앱 이름, `docs/screenshots/` 12장 다시 찍음
+
 **4차 정리 (문서 구조 분리)**
 
 - 저장소 README를 저장소 소개형으로 새로 씀
