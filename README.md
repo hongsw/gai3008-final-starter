@@ -2,6 +2,8 @@
 
 # GAI3008 기말 프로젝트 Flutter 시작 템플릿
 
+**한국어** · [English](i18n/README.en.md) · [日本語](i18n/README.ja.md) · [简体中文](i18n/README.zh-CN.md) · [繁體中文](i18n/README.zh-TW.md) · [Español](i18n/README.es.md) · [Français](i18n/README.fr.md) · [Deutsch](i18n/README.de.md) · [Português (BR)](i18n/README.pt-BR.md) · [Русский](i18n/README.ru.md) · [Italiano](i18n/README.it.md) · [Tiếng Việt](i18n/README.vi.md) · [Bahasa Indonesia](i18n/README.id.md) · [ไทย](i18n/README.th.md) · [Türkçe](i18n/README.tr.md) · [العربية](i18n/README.ar.md) · [हिन्दी](i18n/README.hi.md) · [Polski](i18n/README.pl.md) · [Nederlands](i18n/README.nl.md) · [Українська](i18n/README.uk.md) · [Bahasa Melayu](i18n/README.ms.md)
+
 **Use this template**으로 복사한 뒤, 예시 앱 "가 볼 곳"을 내 앱으로 바꿔 가며 GAI3008 기말 필수 요소를 채웁니다. 목록 · 상세 · 폼 3화면이 json-server에서 데이터를 읽고 씁니다.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
