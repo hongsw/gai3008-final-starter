@@ -1,25 +1,69 @@
-# 가 볼 곳 — GAI3008 기말 시작 템플릿
+<div align="center">
 
-> **데모 사이트(서버 없이 바로 써 보기): https://hongsw.github.io/gai3008-final-starter/**
+# 가 볼 곳
 
-연세대학교 GAI3008-01 기말 프로젝트를 위한 **Flutter 시작 템플릿**입니다. 예시 앱 "가 볼 곳"(가 보고 싶은 장소 목록)이 **목록 → 상세 → 추가/수정 폼** 3화면으로 json-server와 실제로 데이터를 주고받습니다. GitHub의 **Use this template**으로 내 저장소를 만든 뒤, 이 예시를 **내 중간고사 앱으로 바꿔 가며** 기말 필수 요소를 하나씩 채웁니다.
+**GAI3008 기말 프로젝트 시작 템플릿** — 목록 · 상세 · 폼 3화면이 json-server와 실제로 데이터를 주고받는 Flutter 예시 앱
 
-![데모 사이트 — 목록 화면](docs/screenshots/00_demo_site.png)
+[![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://docs.flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+[![Demo](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f?logo=github)](https://hongsw.github.io/gai3008-final-starter/)
+[![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
+[![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-이 README는 **저장소 소개와 문서 지도**입니다. 단계별 진행 안내는 [docs/guide/](docs/guide/README.md), AI에 붙여 넣을 프롬프트는 [docs/prompts/](docs/prompts/README.md), 더 깊이 공부할 자료는 [docs/learn/](docs/learn/README.md), 주차별 강의자료 PDF는 [docs/learn/lectures/](docs/learn/lectures/README.md)에 있습니다.
+[데모](https://hongsw.github.io/gai3008-final-starter/) · [5분 시작](#5분-시작) · [가이드](docs/guide/README.md) · [프롬프트](docs/prompts/README.md) · [학습 자료](docs/learn/README.md) · [강의자료](docs/learn/lectures/README.md)
+
+<img src="docs/screenshots/hero.png" alt="목록 · 상세 · 추가 폼 3화면" width="860">
+
+</div>
+
+**Use this template**으로 내 저장소를 만든 뒤, 예시 앱 "가 볼 곳"(가 보고 싶은 장소 목록)을 **내 중간고사 앱으로 바꿔 가며** 기말 필수 요소를 하나씩 채웁니다. 이 README는 저장소 소개와 문서 지도이고, 단계별 진행은 [docs/guide/](docs/guide/README.md)에 있습니다.
+
+**목차** · [기능](#기능) · [화면 갤러리](#화면-갤러리) · [5분 시작](#5분-시작) · [문서 지도](#문서-지도) · [기술 스택](#기술-스택과-기본기-원칙) · [기말 가이드 v2.3](#기말-가이드-v23과의-관계) · [개인정보](#개인정보-주의)
 
 ---
 
-## 이 템플릿으로 할 수 있는 것
+## 기능
 
-| 화면 | 보여 주는 기본기 | 스크린샷 |
-|---|---|---|
-| 목록 | `FutureBuilder` 4상태(로딩 · 오류 · 빈 · 데이터), json-server GET | [01](docs/screenshots/01_list_data.png) · [로딩](docs/screenshots/08_state_loading.png) · [오류](docs/screenshots/06_state_error.png) · [빈](docs/screenshots/07_state_empty.png) |
-| 상세 | Provider로 즐겨찾기 공유, `Hero` 전환, AI 제안 카드(미리 준비한 답) | [02](docs/screenshots/02_detail_favorite_ai.png) · [공유 결과](docs/screenshots/02b_list_shared_favorite.png) |
-| 추가/수정 폼 | `Form` 검증, POST · PATCH, 다크패턴 나쁜 예와 정직한 예 비교 | [03](docs/screenshots/03_form_validation.png) · [04](docs/screenshots/04_form_darkpattern.png) · [POST 후](docs/screenshots/05_list_after_post.png) · [PATCH 후](docs/screenshots/05b_detail_after_patch.png) |
-| 화면 4 · 5 | 내 앱 화면으로 바꿔 끼울 빈 자리(`todo_screen.dart`) | — |
+| 화면 | 보여 주는 기본기 |
+|---|---|
+| 목록 | `FutureBuilder` 4상태(로딩 · 오류 · 빈 · 데이터), json-server GET |
+| 상세 | Provider로 즐겨찾기 공유, `Hero` 전환, AI 제안 카드(미리 준비한 답) |
+| 추가 · 수정 폼 | `Form` 검증, POST · PATCH, 다크패턴 예시와 정직한 버전 비교 |
+| 화면 4 · 5 | 내 앱 화면으로 바꿔 끼울 빈 자리(`todo_screen.dart`) |
 
-데모 사이트는 json-server 대신 메모리 목록을 쓰므로(`DEMO=true`), 새로고침하면 처음 데이터로 돌아갑니다. ☰ 메뉴에서 4상태 · 다크패턴 예시 · 움직임 줄이기를 직접 켜 볼 수 있습니다.
+[데모 사이트](https://hongsw.github.io/gai3008-final-starter/)는 서버 없이 메모리 목록(`DEMO=true`)으로 돌아서, 새로고침하면 처음 데이터로 돌아갑니다. ☰ 메뉴에서 4상태 · 다크패턴 예시 · 움직임 줄이기를 직접 켜 볼 수 있습니다.
+
+## 화면 갤러리
+
+**FutureBuilder 4상태** — 사용자가 지금 무슨 일이 일어나는지 늘 알 수 있게
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/08_state_loading.png" alt="로딩" width="180"><br><sub>로딩</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/06_state_error.png" alt="오류" width="180"><br><sub>오류 · 다시 시도</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/07_state_empty.png" alt="빈 목록" width="180"><br><sub>빈 목록</sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/01_list_data.png" alt="데이터" width="180"><br><sub>데이터</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>쓰기 · 상태 공유 · 다크패턴 화면 더 보기</b> (6장)</summary>
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/screenshots/03_form_validation.png" alt="폼 검증" width="220"><br><sub>폼 검증 — 빈 칸은 저장 안 됨</sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/05_list_after_post.png" alt="POST 후 목록" width="220"><br><sub>POST 후 목록에 추가</sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/05b_detail_after_patch.png" alt="PATCH 후 상세" width="220"><br><sub>PATCH 후 상세 반영</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/02_detail_favorite_ai.png" alt="상세 즐겨찾기와 AI 카드" width="220"><br><sub>상세 — 즐겨찾기 · AI 예시 카드</sub></td>
+    <td align="center"><img src="docs/screenshots/02b_list_shared_favorite.png" alt="목록에 공유된 즐겨찾기" width="220"><br><sub>Provider 공유 — 목록 하트 · 개수</sub></td>
+    <td align="center"><img src="docs/screenshots/04_form_darkpattern.png" alt="다크패턴 비교" width="220"><br><sub>다크패턴 예시 vs 정직한 버전</sub></td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
@@ -46,6 +90,9 @@
 
 ## 무엇이 들어 있나
 
+<details>
+<summary><b>폴더 구조 펼치기</b></summary>
+
 ```text
 gai3008-final-starter/
 ├── README.md                 ← 지금 이 문서 (저장소 소개 · 문서 지도)
@@ -67,9 +114,13 @@ gai3008-final-starter/
 │   │   └── lectures/         ← 주차별 강의자료 PDF (1~7주 · 11~14주 + 기말 가이드 v2.3)
 │   ├── goal.md · menu.md · progress.md   ← 내가 채우는 양식 3종
 │   ├── CHANGELOG.md          ← 템플릿이 바뀐 기록
-│   └── screenshots/          ← 템플릿 실행 화면 11장
+│   └── screenshots/          ← 템플릿 실행 화면 11장 + hero.png
 └── .github/workflows/pages.yml  ← 데모 사이트 배포 (원본 저장소에서만 동작)
 ```
+
+</details>
+
+`lib/`는 화면 → ViewModel → Repository 3층, `server/`는 json-server, `docs/`는 가이드 · 프롬프트 · 학습 자료 · 양식입니다.
 
 ---
 
