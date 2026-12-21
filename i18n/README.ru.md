@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Демо](https://hongsw.github.io/gai3008-final-starter/) · [Старт за 5 минут](#старт-за-5-минут) · [Руководство](../docs/guide/README.md) · [Промпты](../docs/prompts/README.md) · [Учебные материалы](../docs/learn/README.md) · [Слайды лекций](../docs/learn/lectures/README.md) (документация на корейском)
+[Демо](https://hongsw.github.io/gai3008-final-starter/) · [Руководство по итоговому проекту](https://hongsw.github.io/gai3008-final-starter/guide/) · [Старт за 5 минут](#старт-за-5-минут) · [Руководство](../docs/guide/README.md) · [Промпты](../docs/prompts/README.md) · [Учебные материалы](../docs/learn/README.md) · [Слайды лекций](../docs/learn/lectures/README.md) (документация на корейском)
 
 <img src="../docs/screenshots/hero.png" alt="Три экрана: список · детали · форма добавления" width="860">
 

@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[展示](https://hongsw.github.io/gai3008-final-starter/) · [5 分鐘上手](#5-分鐘上手) · [指南](../docs/guide/README.md) · [提示詞](../docs/prompts/README.md) · [學習資源](../docs/learn/README.md) · [課程講義](../docs/learn/lectures/README.md)(文件為韓文)
+[展示](https://hongsw.github.io/gai3008-final-starter/) · [期末專題指南](https://hongsw.github.io/gai3008-final-starter/guide/) · [5 分鐘上手](#5-分鐘上手) · [指南](../docs/guide/README.md) · [提示詞](../docs/prompts/README.md) · [學習資源](../docs/learn/README.md) · [課程講義](../docs/learn/lectures/README.md)(文件為韓文)
 
 <img src="../docs/screenshots/hero.png" alt="清單 · 詳細 · 新增表單三個畫面" width="860">
 

@@ -12,7 +12,7 @@ Kopiere das Template mit **Use this template**, ersetze die Beispiel-App „Gach
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Start in 5 Minuten](#start-in-5-minuten) · [Leitfaden](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Lernmaterialien](../docs/learn/README.md) · [Vorlesungsfolien](../docs/learn/lectures/README.md) (Dokumentation auf Koreanisch)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Leitfaden zum Abschlussprojekt](https://hongsw.github.io/gai3008-final-starter/guide/) · [Start in 5 Minuten](#start-in-5-minuten) · [Leitfaden](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Lernmaterialien](../docs/learn/README.md) · [Vorlesungsfolien](../docs/learn/lectures/README.md) (Dokumentation auf Koreanisch)
 
 <img src="../docs/screenshots/hero.png" alt="Die drei Screens: Liste · Detail · Formular zum Hinzufügen" width="860">
 

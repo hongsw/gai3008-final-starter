@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[デモ](https://hongsw.github.io/gai3008-final-starter/) · [5分で始める](#5分で始める) · [ガイド](../docs/guide/README.md) · [プロンプト](../docs/prompts/README.md) · [学習資料](../docs/learn/README.md) · [講義資料](../docs/learn/lectures/README.md)(ドキュメントは韓国語)
+[デモ](https://hongsw.github.io/gai3008-final-starter/) · [期末プロジェクトガイド](https://hongsw.github.io/gai3008-final-starter/guide/) · [5分で始める](#5分で始める) · [ガイド](../docs/guide/README.md) · [プロンプト](../docs/prompts/README.md) · [学習資料](../docs/learn/README.md) · [講義資料](../docs/learn/lectures/README.md)(ドキュメントは韓国語)
 
 <img src="../docs/screenshots/hero.png" alt="一覧 · 詳細 · 追加フォームの 3 画面" width="860">
 

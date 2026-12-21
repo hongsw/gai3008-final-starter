@@ -12,7 +12,7 @@ Copy it with **Use this template**, then turn the example app "Gachigaja" (같�
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [5-Minute Start](#5-minute-start) · [Guide](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Learning Resources](../docs/learn/README.md) · [Lecture Slides](../docs/learn/lectures/README.md) (docs in Korean)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Final Project Guide](https://hongsw.github.io/gai3008-final-starter/guide/) · [5-Minute Start](#5-minute-start) · [Guide](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Learning Resources](../docs/learn/README.md) · [Lecture Slides](../docs/learn/lectures/README.md) (docs in Korean)
 
 <img src="../docs/screenshots/hero.png" alt="Three screens: list · detail · add form" width="860">
 

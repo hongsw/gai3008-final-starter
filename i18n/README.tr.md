@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [5 dakikada başlangıç](#5-dakikada-başlangıç) · [Kılavuz](../docs/guide/README.md) · [Promptlar](../docs/prompts/README.md) · [Öğrenme kaynakları](../docs/learn/README.md) · [Ders slaytları](../docs/learn/lectures/README.md) (dokümanlar Korece)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Final projesi kılavuzu](https://hongsw.github.io/gai3008-final-starter/guide/) · [5 dakikada başlangıç](#5-dakikada-başlangıç) · [Kılavuz](../docs/guide/README.md) · [Promptlar](../docs/prompts/README.md) · [Öğrenme kaynakları](../docs/learn/README.md) · [Ders slaytları](../docs/learn/lectures/README.md) (dokümanlar Korece)
 
 <img src="../docs/screenshots/hero.png" alt="Liste · detay · ekleme formu: üç ekran" width="860">
 

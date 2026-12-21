@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[데모](https://hongsw.github.io/gai3008-final-starter/) · [5분 시작](#5분-시작) · [가이드](docs/guide/README.md) · [프롬프트](docs/prompts/README.md) · [학습 자료](docs/learn/README.md) · [강의자료](docs/learn/lectures/README.md)
+[데모](https://hongsw.github.io/gai3008-final-starter/) · [기말 프로젝트 가이드](https://hongsw.github.io/gai3008-final-starter/guide/) · [5분 시작](#5분-시작) · [가이드](docs/guide/README.md) · [프롬프트](docs/prompts/README.md) · [학습 자료](docs/learn/README.md) · [강의자료](docs/learn/lectures/README.md)
 
 <img src="docs/screenshots/hero.png" alt="목록 · 상세 · 추가 폼 3화면" width="860">
 

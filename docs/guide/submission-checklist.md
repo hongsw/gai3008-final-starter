@@ -41,7 +41,7 @@
 
 템플릿 스크린샷은 [`docs/screenshots/`](../screenshots/)에 있습니다. 목록(01), 상세·AI(02), 즐겨찾기 공유(02b), 폼 검증(03), 다크패턴(04), POST 후 목록(05), PATCH 후 상세(05b), 오류(06), 빈(07), 로딩(08).
 
-참고: Flutter 공식 문서 https://docs.flutter.dev · provider https://pub.dev/packages/provider · http https://pub.dev/packages/http · json-server 0.17.4 https://github.com/typicode/json-server/tree/v0.17.4 · 기말 가이드 https://gai3008-final-a6099841.miri.dev
+참고: Flutter 공식 문서 https://docs.flutter.dev · provider https://pub.dev/packages/provider · http https://pub.dev/packages/http · json-server 0.17.4 https://github.com/typicode/json-server/tree/v0.17.4 · 기말 가이드 https://hongsw.github.io/gai3008-final-starter/guide/
 
 ---
 

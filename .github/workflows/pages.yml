@@ -31,6 +31,8 @@ jobs:
       - run: flutter analyze
       - run: flutter test
       - run: flutter build web --release --dart-define=DEMO=true --base-href /gai3008-final-starter/
+      # 기말 프로젝트 가이드(정적 HTML · PDF)를 /guide/ 아래에 함께 올린다. docs/ 마크다운은 올리지 않는다.
+      - run: cp -R guide build/web/guide
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web

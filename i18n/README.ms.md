@@ -12,7 +12,7 @@ Salin dengan **Use this template**, kemudian tukar aplikasi contoh "Gachigaja" (
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Mula dalam 5 minit](#mula-dalam-5-minit) · [Panduan](../docs/guide/README.md) · [Prompt](../docs/prompts/README.md) · [Bahan pembelajaran](../docs/learn/README.md) · [Slaid kuliah](../docs/learn/lectures/README.md) (dokumentasi dalam bahasa Korea)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Panduan projek akhir](https://hongsw.github.io/gai3008-final-starter/guide/) · [Mula dalam 5 minit](#mula-dalam-5-minit) · [Panduan](../docs/guide/README.md) · [Prompt](../docs/prompts/README.md) · [Bahan pembelajaran](../docs/learn/README.md) · [Slaid kuliah](../docs/learn/lectures/README.md) (dokumentasi dalam bahasa Korea)
 
 <img src="../docs/screenshots/hero.png" alt="Tiga skrin: senarai · butiran · borang tambah" width="860">
 

@@ -12,7 +12,7 @@ Sao chép bằng **Use this template**, rồi thay dần ứng dụng mẫu "Gac
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Bắt đầu trong 5 phút](#bắt-đầu-trong-5-phút) · [Hướng dẫn](../docs/guide/README.md) · [Prompt](../docs/prompts/README.md) · [Tài liệu học tập](../docs/learn/README.md) · [Bài giảng](../docs/learn/lectures/README.md) (tài liệu bằng tiếng Hàn)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Hướng dẫn dự án cuối kỳ](https://hongsw.github.io/gai3008-final-starter/guide/) · [Bắt đầu trong 5 phút](#bắt-đầu-trong-5-phút) · [Hướng dẫn](../docs/guide/README.md) · [Prompt](../docs/prompts/README.md) · [Tài liệu học tập](../docs/learn/README.md) · [Bài giảng](../docs/learn/lectures/README.md) (tài liệu bằng tiếng Hàn)
 
 <img src="../docs/screenshots/hero.png" alt="Ba màn hình: danh sách · chi tiết · biểu mẫu thêm mới" width="860">
 

@@ -12,7 +12,7 @@ Kopieer de repository met **Use this template**, vervang daarna stap voor stap d
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Starten in 5 minuten](#starten-in-5-minuten) · [Gids](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Leermateriaal](../docs/learn/README.md) · [Collegeslides](../docs/learn/lectures/README.md) (documentatie in het Koreaans)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Gids voor het eindproject](https://hongsw.github.io/gai3008-final-starter/guide/) · [Starten in 5 minuten](#starten-in-5-minuten) · [Gids](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Leermateriaal](../docs/learn/README.md) · [Collegeslides](../docs/learn/lectures/README.md) (documentatie in het Koreaans)
 
 <img src="../docs/screenshots/hero.png" alt="Drie schermen: lijst · detail · toevoegformulier" width="860">
 

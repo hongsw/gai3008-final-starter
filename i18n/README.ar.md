@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[العرض التجريبي](https://hongsw.github.io/gai3008-final-starter/) · [البدء في 5 دقائق](#البدء-في-5-دقائق) · [الدليل](../docs/guide/README.md) · [الموجّهات](../docs/prompts/README.md) · [مصادر التعلّم](../docs/learn/README.md) · [شرائح المحاضرات](../docs/learn/lectures/README.md) (الوثائق باللغة الكورية)
+[العرض التجريبي](https://hongsw.github.io/gai3008-final-starter/) · [دليل المشروع النهائي](https://hongsw.github.io/gai3008-final-starter/guide/) · [البدء في 5 دقائق](#البدء-في-5-دقائق) · [الدليل](../docs/guide/README.md) · [الموجّهات](../docs/prompts/README.md) · [مصادر التعلّم](../docs/learn/README.md) · [شرائح المحاضرات](../docs/learn/lectures/README.md) (الوثائق باللغة الكورية)
 
 <img src="../docs/screenshots/hero.png" alt="الشاشات الثلاث: القائمة · التفاصيل · نموذج الإضافة" width="860">
 

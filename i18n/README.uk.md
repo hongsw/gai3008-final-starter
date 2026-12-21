@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Демо](https://hongsw.github.io/gai3008-final-starter/) · [Старт за 5 хвилин](#старт-за-5-хвилин) · [Посібник](../docs/guide/README.md) · [Промпти](../docs/prompts/README.md) · [Навчальні матеріали](../docs/learn/README.md) · [Слайди лекцій](../docs/learn/lectures/README.md) (документація корейською)
+[Демо](https://hongsw.github.io/gai3008-final-starter/) · [Посібник з підсумкового проєкту](https://hongsw.github.io/gai3008-final-starter/guide/) · [Старт за 5 хвилин](#старт-за-5-хвилин) · [Посібник](../docs/guide/README.md) · [Промпти](../docs/prompts/README.md) · [Навчальні матеріали](../docs/learn/README.md) · [Слайди лекцій](../docs/learn/lectures/README.md) (документація корейською)
 
 <img src="../docs/screenshots/hero.png" alt="Три екрани: список · деталі · форма додавання" width="860">
 

@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[เดโม](https://hongsw.github.io/gai3008-final-starter/) · [เริ่มต้นใน 5 นาที](#เริ่มต้นใน-5-นาที) · [คู่มือ](../docs/guide/README.md) · [พรอมต์](../docs/prompts/README.md) · [แหล่งเรียนรู้](../docs/learn/README.md) · [สไลด์บรรยาย](../docs/learn/lectures/README.md) (เอกสารเป็นภาษาเกาหลี)
+[เดโม](https://hongsw.github.io/gai3008-final-starter/) · [คู่มือโปรเจกต์ปลายภาค](https://hongsw.github.io/gai3008-final-starter/guide/) · [เริ่มต้นใน 5 นาที](#เริ่มต้นใน-5-นาที) · [คู่มือ](../docs/guide/README.md) · [พรอมต์](../docs/prompts/README.md) · [แหล่งเรียนรู้](../docs/learn/README.md) · [สไลด์บรรยาย](../docs/learn/lectures/README.md) (เอกสารเป็นภาษาเกาหลี)
 
 <img src="../docs/screenshots/hero.png" alt="3 หน้าจอ: รายการ · รายละเอียด · ฟอร์มเพิ่ม" width="860">
 

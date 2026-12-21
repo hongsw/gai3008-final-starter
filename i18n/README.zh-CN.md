@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[演示](https://hongsw.github.io/gai3008-final-starter/) · [5 分钟上手](#5-分钟上手) · [指南](../docs/guide/README.md) · [提示词](../docs/prompts/README.md) · [学习资料](../docs/learn/README.md) · [课件](../docs/learn/lectures/README.md)(文档为韩语)
+[演示](https://hongsw.github.io/gai3008-final-starter/) · [期末项目指南](https://hongsw.github.io/gai3008-final-starter/guide/) · [5 分钟上手](#5-分钟上手) · [指南](../docs/guide/README.md) · [提示词](../docs/prompts/README.md) · [学习资料](../docs/learn/README.md) · [课件](../docs/learn/lectures/README.md)(文档为韩语)
 
 <img src="../docs/screenshots/hero.png" alt="列表 · 详情 · 添加表单三个页面" width="860">
 

@@ -12,7 +12,7 @@
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[डेमो](https://hongsw.github.io/gai3008-final-starter/) · [5 मिनट में शुरुआत](#5-मिनट-में-शुरुआत) · [गाइड](../docs/guide/README.md) · [प्रॉम्प्ट](../docs/prompts/README.md) · [सीखने की सामग्री](../docs/learn/README.md) · [लेक्चर स्लाइड](../docs/learn/lectures/README.md) (डॉक्यूमेंट कोरियाई में हैं)
+[डेमो](https://hongsw.github.io/gai3008-final-starter/) · [अंतिम प्रोजेक्ट गाइड](https://hongsw.github.io/gai3008-final-starter/guide/) · [5 मिनट में शुरुआत](#5-मिनट-में-शुरुआत) · [गाइड](../docs/guide/README.md) · [प्रॉम्प्ट](../docs/prompts/README.md) · [सीखने की सामग्री](../docs/learn/README.md) · [लेक्चर स्लाइड](../docs/learn/lectures/README.md) (डॉक्यूमेंट कोरियाई में हैं)
 
 <img src="../docs/screenshots/hero.png" alt="सूची · विवरण · जोड़ने का फ़ॉर्म: तीन स्क्रीन" width="860">
 

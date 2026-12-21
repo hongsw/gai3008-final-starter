@@ -12,7 +12,7 @@ Cópiala con **Use this template** y ve sustituyendo la app de ejemplo "Gachigaj
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Inicio en 5 minutos](#inicio-en-5-minutos) · [Guía](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Materiales de aprendizaje](../docs/learn/README.md) · [Diapositivas de clase](../docs/learn/lectures/README.md) (documentación en coreano)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Guía del proyecto final](https://hongsw.github.io/gai3008-final-starter/guide/) · [Inicio en 5 minutos](#inicio-en-5-minutos) · [Guía](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Materiales de aprendizaje](../docs/learn/README.md) · [Diapositivas de clase](../docs/learn/lectures/README.md) (documentación en coreano)
 
 <img src="../docs/screenshots/hero.png" alt="Las tres pantallas: lista · detalle · formulario de alta" width="860">
 

@@ -12,7 +12,7 @@ Skopiuj repozytorium przyciskiem **Use this template**, a potem krok po kroku za
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Start w 5 minut](#start-w-5-minut) · [Przewodnik](../docs/guide/README.md) · [Prompty](../docs/prompts/README.md) · [Materiały do nauki](../docs/learn/README.md) · [Slajdy z wykładów](../docs/learn/lectures/README.md) (dokumentacja po koreańsku)
+[Demo](https://hongsw.github.io/gai3008-final-starter/) · [Przewodnik po projekcie końcowym](https://hongsw.github.io/gai3008-final-starter/guide/) · [Start w 5 minut](#start-w-5-minut) · [Przewodnik](../docs/guide/README.md) · [Prompty](../docs/prompts/README.md) · [Materiały do nauki](../docs/learn/README.md) · [Slajdy z wykładów](../docs/learn/lectures/README.md) (dokumentacja po koreańsku)
 
 <img src="../docs/screenshots/hero.png" alt="Trzy ekrany: lista · szczegóły · formularz dodawania" width="860">
 

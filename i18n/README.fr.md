@@ -12,7 +12,7 @@ Copiez-le avec **Use this template**, puis remplacez peu à peu l'app d'exemple 
 [![Deploy demo site](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml/badge.svg)](https://github.com/hongsw/gai3008-final-starter/actions/workflows/pages.yml)
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-238636?logo=github&logoColor=white)](https://github.com/hongsw/gai3008-final-starter/generate)
 
-[Démo](https://hongsw.github.io/gai3008-final-starter/) · [Démarrage en 5 minutes](#démarrage-en-5-minutes) · [Guide](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Ressources d'apprentissage](../docs/learn/README.md) · [Supports de cours](../docs/learn/lectures/README.md) (documentation en coréen)
+[Démo](https://hongsw.github.io/gai3008-final-starter/) · [Guide du projet final](https://hongsw.github.io/gai3008-final-starter/guide/) · [Démarrage en 5 minutes](#démarrage-en-5-minutes) · [Guide](../docs/guide/README.md) · [Prompts](../docs/prompts/README.md) · [Ressources d'apprentissage](../docs/learn/README.md) · [Supports de cours](../docs/learn/lectures/README.md) (documentation en coréen)
 
 <img src="../docs/screenshots/hero.png" alt="Les trois écrans : liste · détail · formulaire d'ajout" width="860">
 
